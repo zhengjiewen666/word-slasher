@@ -4,10 +4,12 @@
     "word": "enroll",
     "phonetic": "/ɪnˈrəʊl/",
     "meaning": "[v.] 招收，吸收；登记，注册（入校/加入课程等）",
-    "detail": "核心搭配: enroll in (a course / school); enroll sb. in / on sth.; enrollment rate | 考点提示: 单元测试Q15、Q35核心考点，常考搭配 enroll in",
+    "detail": "核心搭配: enroll in (a course / school); enroll sb. in / on sth.; enrollment rate | 考点提示: 单元测试Q15、Q35核心考点，常考搭配 enroll in | 【U1小测Q5 / 速测Q4】enroll in (at) a university；U1篇章翻译: enrolled you in my class",
     "example": "More college graduates choose to enroll in short-term training courses to improve their practical work skills.",
     "slashed": true,
-    "example_trans": "越来越多的大学毕业生选择参加短期培训课程，以提高实际工作技能。"
+    "example_trans": "越来越多的大学毕业生选择参加短期培训课程，以提高实际工作技能。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_2",
@@ -17,7 +19,9 @@
     "detail": "核心搭配: object to doing sth.; a physical object; object of study; raise an objection | 考点提示: 作动词时后接介词 to + 名词/动名词",
     "example": "No one objected to the proposal when it was presented at the meeting.",
     "slashed": true,
-    "example_trans": "在会议上提出该提案时，没有人表示反对。"
+    "example_trans": "在会议上提出该提案时，没有人表示反对。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_3",
@@ -27,7 +31,9 @@
     "detail": "核心搭配: achieve one's objective; an objective assessment / view; remain objective | 考点提示: 区分 subjective (主观的)",
     "example": "Scientists must maintain an objective attitude when observing natural specimens.",
     "slashed": true,
-    "example_trans": "科学家在观察自然标本时必须保持客观的态度。"
+    "example_trans": "科学家在观察自然标本时必须保持客观的态度。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_4",
@@ -37,7 +43,9 @@
     "detail": "核心搭配: have / raise an objection to sth.; without objection | 考点提示: 搭配 have an objection to sth.",
     "example": "The committee voiced strong objections to the proposed construction plan.",
     "slashed": true,
-    "example_trans": "委员会对拟议的施工方案提出了强烈反对。"
+    "example_trans": "委员会对拟议的施工方案提出了强烈反对。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_5",
@@ -47,7 +55,9 @@
     "detail": "核心搭配: historical antecedents; antecedent events; antecedent to sth. | 考点提示: 词根 cede (走) + ante (前) -> 先前发生的事物",
     "example": "We cannot fully understand the present situation without knowing its historical antecedents.",
     "slashed": false,
-    "example_trans": "如果不了解其历史前情，我们就无法充分理解当前的局势。"
+    "example_trans": "如果不了解其历史前情，我们就无法充分理解当前的局势。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_6",
@@ -57,7 +67,9 @@
     "detail": "核心搭配: precede sb. / sth.; be preceded by; preceding chapter | 考点提示: 形近词辨析核心：precede (先于), proceed (推进), recede (后退)",
     "example": "A brief introduction will precede the guest lecture.",
     "slashed": false,
-    "example_trans": "特邀讲座之前会有一段简短的介绍。"
+    "example_trans": "特邀讲座之前会有一段简短的介绍。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_7",
@@ -67,7 +79,9 @@
     "detail": "核心搭配: proceed with sth.; proceed to do sth.; proceed from | 考点提示: 常用搭配 proceed with 继续进行",
     "example": "After a short break, the professor proceeded with his detailed explanation.",
     "slashed": true,
-    "example_trans": "短暂休息后，教授继续进行详细的讲解。"
+    "example_trans": "短暂休息后，教授继续进行详细的讲解。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_8",
@@ -77,7 +91,9 @@
     "detail": "核心搭配: recede into the distance; recede from view; floodwaters recede | 考点提示: 侧重在空间或时间上向后退缩或逐渐模糊",
     "example": "As the years passed, painful childhood memories began to recede into the background.",
     "slashed": true,
-    "example_trans": "随着岁月流逝，童年的痛苦记忆开始渐渐淡出脑海。"
+    "example_trans": "随着岁月流逝，童年的痛苦记忆开始渐渐淡出脑海。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_9",
@@ -87,7 +103,9 @@
     "detail": "核心搭配: exceed expectations; exceed the speed limit; exceed one's authority | 考点提示: 派生词：exceedingly (adv. 极其，非常)",
     "example": "The final sales volume significantly exceeded the company's annual target.",
     "slashed": true,
-    "example_trans": "最终的销售额大幅超出了公司的年度目标。"
+    "example_trans": "最终的销售额大幅超出了公司的年度目标。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_10",
@@ -97,7 +115,9 @@
     "detail": "核心搭配: secede from (a nation / federation); right to secede | 考点提示: 前缀 se- (分开) + cede (走)",
     "example": "Several southern states voted to secede from the Union prior to the Civil War.",
     "slashed": false,
-    "example_trans": "在内战爆发之前，南部几个州投票决定脱离联邦独立。"
+    "example_trans": "在内战爆发之前，南部几个州投票决定脱离联邦独立。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_11",
@@ -107,17 +127,21 @@
     "detail": "核心搭配: a biological specimen; collect / examine specimens; specimen bottle | 考点提示: Unit 1课文核心核心实物：解剖台上的鱼标本",
     "example": "Professor Agassiz placed a fish specimen in front of the young student for observation.",
     "slashed": true,
-    "example_trans": "阿加西斯教授把一条鱼标本放在年轻学生面前让他观察。"
+    "example_trans": "阿加西斯教授把一条鱼标本放在年轻学生面前让他观察。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_12",
     "word": "explicit",
     "phonetic": "/ɪkˈsplɪsɪt/",
     "meaning": "[adj.] 明确的，清楚明白的，直截了当的",
-    "detail": "核心搭配: explicit instructions; make sth. explicit; explicit rules; explicitly state | 考点提示: 单元测试Q11核心考点，汉译英重点词；反义词 implicit",
+    "detail": "核心搭配: explicit instructions; make sth. explicit; explicit rules; explicitly state | 考点提示: 单元测试Q11核心考点，汉译英重点词；反义词 implicit | 【U1小测Q21 / 速测Q6】explicit instructions / explicit answers；U1篇章翻译核心词",
     "example": "She did not give explicit answers to every question, but encouraged students to think critically.",
     "slashed": true,
-    "example_trans": "她没有对每个问题给出明确直白的答案，而是鼓励学生批判性思考。"
+    "example_trans": "她没有对每个问题给出明确直白的答案，而是鼓励学生批判性思考。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_13",
@@ -127,17 +151,21 @@
     "detail": "核心搭配: implicit assumption; implicit agreement; implicit trust in sb. | 考点提示: 反义词：explicit",
     "example": "There was an implicit understanding between the two researchers that they would share the credit.",
     "slashed": true,
-    "example_trans": "两位研究人员之间有一种心照不宣的默契，那就是共享这项学术成果。"
+    "example_trans": "两位研究人员之间有一种心照不宣的默契，那就是共享这项学术成果。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_14",
     "word": "entrust",
     "phonetic": "/ɪnˈtrʌst/",
     "meaning": "[v.] 委托，托付，把…托付给",
-    "detail": "核心搭配: entrust sb. with sth.; entrust sth. to sb. | 考点提示: 单元测试Q22考点，必背双重搭配：entrust sb. with sth. / entrust sth. to sb.",
+    "detail": "核心搭配: entrust sb. with sth.; entrust sth. to sb. | 考点提示: 单元测试Q22考点，必背双重搭配：entrust sb. with sth. / entrust sth. to sb. | 【期末真题考点】2024期末Q47原题：When managers entrust employees with important decisions...（必背 entrust sb. with sth. / entrust sth. to sb.；干扰项 ensure/relate/ensue）| 【U1小测Q20 / 速测Q5】",
     "example": "The manager decided to entrust the crucial task to a reliable colleague with rich practical experience.",
     "slashed": true,
-    "example_trans": "经理决定将这项关键任务托付给一位具有丰富实战经验的可靠同事。"
+    "example_trans": "经理决定将这项关键任务托付给一位具有丰富实战经验的可靠同事。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_15",
@@ -147,7 +175,9 @@
     "detail": "核心搭配: moisten one's lips; moisten with water / alcohol | 考点提示: 后缀 -en 表致使；注意 t 不发音",
     "example": "He had to constantly moisten the fish specimen with alcohol to keep it from drying out.",
     "slashed": true,
-    "example_trans": "他必须不断用酒精浸润鱼标本，以防其脱水变干。"
+    "example_trans": "他必须不断用酒精浸润鱼标本，以防其脱水变干。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_16",
@@ -157,7 +187,9 @@
     "detail": "核心搭配: moist eyes; moist air; keep the surface moist | 考点提示: 微湿偏舒服，区别 damp (阴湿不适)",
     "example": "The soil in the greenhouse was kept moist and fertile for seed germination.",
     "slashed": true,
-    "example_trans": "温室里的土壤保持湿润肥沃，以促进种子发芽。"
+    "example_trans": "温室里的土壤保持湿润肥沃，以促进种子发芽。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_17",
@@ -167,7 +199,9 @@
     "detail": "核心搭配: moisture content; absorb / retain moisture; moisture cream | 考点提示: 派生词：moisturize (v. 保湿)",
     "example": "Plants lose moisture through their leaves during hot summer afternoons.",
     "slashed": true,
-    "example_trans": "在炎热夏日的午后，植物会通过叶片散失水分。"
+    "example_trans": "在炎热夏日的午后，植物会通过叶片散失水分。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_18",
@@ -177,27 +211,33 @@
     "detail": "核心搭配: pull out / replace the stopper; conversation stopper (冷场话) | 考点提示: 课文与题集高频词：conversation stopper 终结谈话的冷场话",
     "example": "He pulled the glass stopper from the jar containing the preservative fluid.",
     "slashed": true,
-    "example_trans": "他拔掉装有防腐液的广口瓶玻璃塞。"
+    "example_trans": "他拔掉装有防腐液的广口瓶玻璃塞。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_19",
     "word": "plunge",
     "phonetic": "/plʌndʒ/",
     "meaning": "[v. / n.] v. 投身于，钻研；骤降，暴跌；跳入；n. 暴跌，跳水",
-    "detail": "核心搭配: plunge into (work / study / water); take the plunge (毅然决然尝试); plunge dramatically | 考点提示: 单元测试Q26核心考点，重点考查 plunge into 投身于",
+    "detail": "核心搭配: plunge into (work / study / water); take the plunge (毅然决然尝试); plunge dramatically | 考点提示: 单元测试Q26核心考点，重点考查 plunge into 投身于 | 【U1小测Q8 / 速测Q14】plunge into a task (带着热情投身任务); U1篇章翻译: plunged into her work with great enthusiasm",
     "example": "After receiving the assignment, she plunged into her academic research without hesitation.",
     "slashed": false,
-    "example_trans": "接到任务后，她毫不犹豫地一头扎进了学术研究中。"
+    "example_trans": "接到任务后，她毫不犹豫地一头扎进了学术研究中。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_20",
     "word": "infectious",
     "phonetic": "/ɪnˈfekʃəs/",
     "meaning": "[adj.] 传染性的；（情绪、笑声等）有感染力的",
-    "detail": "核心搭配: infectious disease; infectious laughter / enthusiasm; highly infectious | 考点提示: 单元测试Q3核心考点；近义：contagious (接触传染的)",
+    "detail": "核心搭配: infectious disease; infectious laughter / enthusiasm; highly infectious | 考点提示: 单元测试Q3核心考点；近义：contagious (接触传染的) | 【U1小测Q12 / 速测Q8】easily spread / cheerful infectious enthusiasm；U1篇章翻译: her laugh infectious",
     "example": "His infectious enthusiasm inspired everyone on the project team to work harder.",
     "slashed": true,
-    "example_trans": "他极具感染力的热情激励了项目团队中的每一个人更加努力工作。"
+    "example_trans": "他极具感染力的热情激励了项目团队中的每一个人更加努力工作。",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_21",
@@ -207,7 +247,9 @@
     "detail": "核心搭配: gaze at / into; fix one's gaze upon; steadfast gaze | 考点提示: 四大看辨析之一：gaze(深情/专注凝视) vs stare(吃惊/失礼盯视) vs glance(扫视) vs glimpse(瞥见)",
     "example": "The scientist gazed at the tiny details of the fish specimen for hours.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_22",
@@ -217,7 +259,9 @@
     "detail": "核心搭配: stare at; stare blankly; stare in disbelief | 考点提示: 常含粗鲁或震惊情绪",
     "example": "It is considered impolite to stare at strangers on the street.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_23",
@@ -227,7 +271,9 @@
     "detail": "核心搭配: at first glance (乍一看); glance at one's watch; take a glance | 考点提示: 高频短语 at first glance",
     "example": "At first glance the problem seemed straightforward, but deeper analysis revealed its complexity.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_24",
@@ -237,7 +283,9 @@
     "detail": "核心搭配: catch / get a glimpse of; a fleeting glimpse | 考点提示: 搭配 catch a glimpse of 瞥见",
     "example": "Fans waited outside for hours just to catch a brief glimpse of the film director.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_25",
@@ -247,7 +295,9 @@
     "detail": "核心搭配: haunt sb.'s memories; be haunted by; a favorite haunt | 考点提示: 题集高频词，多用于抽象记忆萦绕",
     "example": "The tragic scene haunted his memory for decades after the event.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_26",
@@ -257,7 +307,9 @@
     "detail": "核心搭配: a haunting melody / tune; haunting beauty; haunting memories | 考点提示: 常修饰 melody, music, beauty",
     "example": "The film concluded with a haunting melody that brought tears to the audience's eyes.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_27",
@@ -267,17 +319,21 @@
     "detail": "核心搭配: a haunted house; have a haunted look on one's face | 考点提示: 形容人面带忧虑或惊恐",
     "example": "The soldier returned from the battlefield with a haunted expression in his eyes.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_28",
     "word": "commend",
     "phonetic": "/kəˈmend/",
     "meaning": "[v.] 赞扬，表扬；推荐；得到赞同",
-    "detail": "核心搭配: commend sb. for sth.; commend itself to sb. (为某人所青睐); highly commended | 考点提示: 单元测试Q12核心考点；搭配 commend sb. for sth.",
+    "detail": "核心搭配: commend sb. for sth.; commend itself to sb. (为某人所青睐); highly commended | 考点提示: 单元测试Q12核心考点；搭配 commend sb. for sth. | 【U1小测Q4 / 速测Q3】commend itself to sb. (为某人所赞同)；【期末真题考点】2024期末Q46干扰项",
     "example": "The professor commended the students who had devoted themselves wholeheartedly to scientific inquiry.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_29",
@@ -287,7 +343,9 @@
     "detail": "核心搭配: steadfast faith / loyalty; steadfast gaze (凝神专注的目光); remain steadfast | 考点提示: 近义词：firm, resolute, unswerving",
     "example": "Despite severe hardships, she remained steadfast in her commitment to medical ethics.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_30",
@@ -297,7 +355,9 @@
     "detail": "核心搭配: be loath to do sth. | 考点提示: 注意为形容词，不能带宾语，常作表语 be loath to do sth.",
     "example": "He was loath to admit that his initial hypothesis had been completely wrong.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_31",
@@ -307,7 +367,9 @@
     "detail": "核心搭配: loathe doing sth.; loathe sb. / sth. | 考点提示: 注意发音带浊辅音 /ð/，为及物动词",
     "example": "They loathe cruelty in any form and advocate for animal welfare.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_32",
@@ -317,7 +379,9 @@
     "detail": "核心搭配: a loathsome creature; loathsome behavior / smell | 考点提示: 反义：delightful, pleasant",
     "example": "The tyrant was remembered throughout history for his loathsome crimes.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_33",
@@ -327,7 +391,9 @@
     "detail": "核心搭配: forbid sb. to do sth.; forbid doing sth.; God forbid! | 考点提示: 常考结构 forbid sb. to do / forbid sb. from doing",
     "example": "School regulations strictly forbid students from using mobile phones during exams.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_34",
@@ -337,7 +403,9 @@
     "detail": "核心搭配: prohibit sb. from doing sth.; strictly prohibited; law prohibits | 考点提示: 侧重官方法律法规约束，搭配 prohibit sb. from doing",
     "example": "Municipal laws prohibit smoking in all indoor public spaces and public transport.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_35",
@@ -347,7 +415,9 @@
     "detail": "核心搭配: impose / lift a ban on sth.; ban sb. from doing sth. | 考点提示: 强调社会舆论与官方全面禁止",
     "example": "The government decided to impose a total ban on single-use plastics.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_36",
@@ -357,7 +427,9 @@
     "detail": "核心搭配: bar sb. from doing sth.; barred windows; behind bars (在狱中) | 考点提示: 搭配 bar sb. from doing sth.",
     "example": "Protesters barred the entrance to the office building, preventing staff from entering.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_37",
@@ -367,7 +439,9 @@
     "detail": "核心搭配: interdict the drug trade; judicial interdict; interdict supply routes | 考点提示: 极正式书面语及法律/军事术语",
     "example": "Naval forces were dispatched to interdict shipments of contraband across the sea.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_38",
@@ -377,17 +451,21 @@
     "detail": "核心搭配: conspicuous consumption (炫耀性消费); be conspicuous by one's absence; highly conspicuous | 考点提示: 近义词：noticeable, eye-catching",
     "example": "The bright red sign was placed in a conspicuous position near the main gate.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_39",
     "word": "visible",
     "phonetic": "/ˈvɪzəbl/",
     "meaning": "[adj.] 看得见的，可见的；明显的",
-    "detail": "核心搭配: visible to the naked eye; highly visible; visible progress | 考点提示: 单元测试Q7核心考点；反义词 invisible",
+    "detail": "核心搭配: visible to the naked eye; highly visible; visible progress | 考点提示: 单元测试Q7核心考点；反义词 invisible | most visible feature；U1黑体核心词",
     "example": "The microscopic organisms are not visible to the naked human eye.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_40",
@@ -397,7 +475,9 @@
     "detail": "核心搭配: visibly shaken / upset; visibly relieved | 考点提示: 常修饰情感状态形容词",
     "example": "She was visibly shaken after hearing the alarming news from home.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_41",
@@ -407,7 +487,9 @@
     "detail": "核心搭配: invisible hand (看不见的手); invisible bacteria; invisible rays | 考点提示: 常用于隐喻或科学语境",
     "example": "Ultraviolet rays are completely invisible to the human eye but can damage skin.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_42",
@@ -417,7 +499,9 @@
     "detail": "核心搭配: operate invisibly; invisibly connected | 考点提示: 副词形式",
     "example": "The underlying algorithms work invisibly in the background to filter online content.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_43",
@@ -427,7 +511,9 @@
     "detail": "核心搭配: an obvious fact / mistake; for obvious reasons; it is obvious that... | 考点提示: 最通用的'明显'词汇",
     "example": "It was obvious from her enthusiastic tone that she loved her academic major.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_44",
@@ -437,7 +523,9 @@
     "detail": "核心搭配: it became apparent that; apparent contradiction; for no apparent reason | 考点提示: 双重含义：显而易见 vs 表面貌似（apparent vs real）",
     "example": "It soon became apparent that the initial calculations contained significant errors.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_45",
@@ -447,7 +535,9 @@
     "detail": "核心搭配: play a prominent role; a prominent scholar / feature; prominently displayed | 考点提示: 既指物理上突出，也指社会地位杰出",
     "example": "He has played a prominent role in promoting international educational exchanges.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_46",
@@ -457,17 +547,21 @@
     "detail": "核心搭配: a striking resemblance (惊人相似); a striking difference; striking features | 考点提示: 经典搭配：striking resemblance / contrast",
     "example": "There is a striking resemblance between the two historical events.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_47",
     "word": "wretched",
     "phonetic": "/ˈretʃɪd/",
     "meaning": "[adj.] 极不幸的，悲惨的，难受的；恶劣的，糟糕的",
-    "detail": "核心搭配: feel wretched; live in wretched poverty; wretched conditions | 考点提示: 单元测试Q8考点，汉译英重点词汇",
+    "detail": "核心搭配: feel wretched; live in wretched poverty; wretched conditions | 考点提示: 单元测试Q8考点，汉译英重点词汇 | 【U1小测Q17 / 速测Q16】miserable；【期末真题考点】2024期末Q48干扰项；U1篇章翻译: feel wretched",
     "example": "Occasionally we would feel wretched because we had to spend hours reading the difficult text.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_48",
@@ -477,7 +571,9 @@
     "detail": "核心搭配: wretchedly poor; feel wretchedly ill | 考点提示: 副词形式",
     "example": "They lived wretchedly in makeshift tents during the harsh winter months.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_49",
@@ -487,27 +583,33 @@
     "detail": "核心搭配: assure sb. of sth.; assure sb. that...; rest assured (请放心) | 考点提示: 宾语必须接人：assure sb. that / assure sb. of sth.",
     "example": "The doctor assured the anxious parents that the surgery had been completely successful.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_50",
     "word": "ensure",
     "phonetic": "/ɪnˈʃʊə(r)/",
     "meaning": "[v.] 确保，保证（确保事情实现或发生）",
-    "detail": "核心搭配: ensure that...; ensure success / safety; take steps to ensure | 考点提示: 宾语接事物或从句：ensure that / ensure sth.（不接人）",
+    "detail": "核心搭配: ensure that...; ensure success / safety; take steps to ensure | 考点提示: 宾语接事物或从句：ensure that / ensure sth.（不接人） | 【期末真题考点】2024期末Q47与形近干扰项 ensue (vi. 继而发生) 同台出现；注意 ensure 确保 / assure 向人保证 / insure 投保",
     "example": "We must take immediate measures to ensure that academic regulations are strictly followed.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_51",
     "word": "reassure",
     "phonetic": "/ˌriːəˈʃʊə(r)/",
     "meaning": "[v.] 使安心，使消除疑虑（使恢复信心和平静）",
-    "detail": "核心搭配: reassure sb. about sth.; reassure sb. that...; smile reassuringly | 考点提示: 单元测试Q20核心考点，重点指'使消退忧虑'",
+    "detail": "核心搭配: reassure sb. about sth.; reassure sb. that...; smile reassuringly | 考点提示: 单元测试Q20核心考点，重点指'使消退忧虑' | 【U1小测Q23 / 速测Q15】消除疑虑使安心；【期末真题考点】2024期末Q42干扰项；U1篇章翻译: Her voice was reassuring",
     "example": "The tutor tried to reassure the nervous freshman that everyone makes mistakes at the start.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_52",
@@ -517,7 +619,9 @@
     "detail": "核心搭配: a reassuring smile / voice / message; reassuring news | 考点提示: 修饰事物或举止",
     "example": "Hearing her mother's calm voice on the telephone was extremely reassuring.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_53",
@@ -527,17 +631,21 @@
     "detail": "核心搭配: symmetrical organs; bilateral symmetry; perfectly symmetrical | 考点提示: 课文核心生物学考点：课文中提及的'对称器官'",
     "example": "Professor Agassiz pointed out that the fish possessed symmetrical organs on both sides.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_54",
     "word": "catalogue",
     "phonetic": "/ˈkætəlɒɡ/",
     "meaning": "[n. / v.] n. 目录，全套清单；v. 编入目录，系统列出",
-    "detail": "核心搭配: library catalogue; mail-order catalogue; catalogue all known species | 考点提示: 也可拼写为 catalog",
+    "detail": "核心搭配: library catalogue; mail-order catalogue; catalogue all known species | 考点提示: 也可拼写为 catalog | 【U1小测Q25】a complete list arranged systematically（目录，详述）",
     "example": "Biologists spent several decades cataloguing all local marine species.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_55",
@@ -547,7 +655,9 @@
     "detail": "核心搭配: inestimable value / worth; of inestimable benefit to | 考点提示: 四大价值词辨析之一：inestimable (无法估量的) vs invaluable (极其宝贵的) vs priceless (无价的) vs worthless (毫无价值的)",
     "example": "The ancient manuscripts are of inestimable historical and cultural value.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_56",
@@ -557,7 +667,9 @@
     "detail": "核心搭配: invaluable advice / assistance; prove invaluable to | 考点提示: 易错警示：invaluable 意为'极宝贵的'，而不是 worthless",
     "example": "Her practical experience in fieldwork proved invaluable during the archaeological project.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_57",
@@ -567,7 +679,9 @@
     "detail": "核心搭配: priceless art treasures; priceless moments / advice | 考点提示: 近义词：invaluable, beyond price",
     "example": "The museum houses a priceless collection of Renaissance oil paintings.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_58",
@@ -577,7 +691,9 @@
     "detail": "核心搭配: worthless paper / promise; totally worthless | 考点提示: 反义词：priceless, invaluable",
     "example": "Without accurate data, all these theoretical models are completely worthless.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_59",
@@ -587,7 +703,9 @@
     "detail": "核心搭配: cultural / historical legacy; leave a lasting legacy; legacy of colonialism | 考点提示: 课文课后核心主题词",
     "example": "Agassiz's scientific legacy continues to inspire generations of modern zoologists.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_60",
@@ -597,7 +715,9 @@
     "detail": "核心搭配: closely / strongly resemble sb.; resemble each other | 考点提示: 语法警示：resemble 不用于被动语态，也不与 with 连用",
     "example": "The newborn dolphin closely resembled its mother in color and form.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_61",
@@ -607,7 +727,9 @@
     "detail": "核心搭配: bear a strong resemblance to; striking resemblance; little resemblance | 考点提示: 核心搭配：bear a resemblance to 与…有相似之处",
     "example": "There is a striking resemblance between the architecture of the two ancient cities.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_62",
@@ -617,7 +739,9 @@
     "detail": "核心搭配: differ from sb./sth.; differ in (size / opinion); beg to differ | 考点提示: 搭配 differ from (区别于) / differ in (在…方面不同)",
     "example": "The two subspecies differ significantly in the structure of their tail fins.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_63",
@@ -627,7 +751,9 @@
     "detail": "核心搭配: make / draw a distinction between; a person of distinction; with distinction | 考点提示: 搭配 draw a distinction between",
     "example": "Philosophers often draw a clear distinction between moral facts and subjective opinions.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_64",
@@ -637,7 +763,9 @@
     "detail": "核心搭配: dissection table (解剖台); perform a dissection; rigorous dissection of the text | 考点提示: 课文高频场景词：解剖与显微镜观察",
     "example": "The biology laboratory had several fish specimens lined up on the dissection table.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_65",
@@ -647,37 +775,45 @@
     "detail": "核心搭配: dissect an animal / frog; dissect a poem / argument | 考点提示: 引申为文学或逻辑上的深度剖析",
     "example": "Students were asked to dissect the poem line by line to understand its metaphorical structure.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_66",
     "word": "aversion",
     "phonetic": "/əˈvɜːʃn/",
     "meaning": "[n.] 厌恶，反感，极度讨厌",
-    "detail": "核心搭配: have / hold an aversion to; a deep-rooted aversion; risk aversion | 考点提示: 单元测试Q23、Q32核心考点，必背搭配 hold an aversion to",
+    "detail": "核心搭配: have / hold an aversion to; a deep-rooted aversion; risk aversion | 考点提示: 单元测试Q23、Q32核心考点，必背搭配 hold an aversion to | 【U1小测Q22 / 速测Q1】strong aversion to (强烈厌恶)；常考介词 to",
     "example": "Many people hold a strong aversion to online gossip because it often spreads false rumors.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_67",
     "word": "bid",
     "phonetic": "/bɪd/",
     "meaning": "[n. / v.] n. 企图，努力；投标，出价；v. 出价；命令，致意",
-    "detail": "核心搭配: submit a bid for; make a bid for power; in a bid to do sth.; bid farewell to | 考点提示: 单元测试Q13核心考点，必背搭配 submit a bid for",
+    "detail": "核心搭配: submit a bid for; make a bid for power; in a bid to do sth.; bid farewell to | 考点提示: 单元测试Q13核心考点，必背搭配 submit a bid for | 【U1速测Q2】bid his guards to close the gates；U1黑体核心词（过去式 bid/bade）",
     "example": "Several construction companies submitted a bid for the municipal renewal project.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_68",
     "word": "reluctance",
     "phonetic": "/rɪˈlʌktəns/",
     "meaning": "[n.] 不情愿，勉强",
-    "detail": "核心搭配: show reluctance to do sth.; overcome one's reluctance; with reluctance | 考点提示: 单元测试Q14核心考点",
+    "detail": "核心搭配: show reluctance to do sth.; overcome one's reluctance; with reluctance | 考点提示: 单元测试Q14核心考点 | with great reluctance；U1篇章翻译核心结尾句",
     "example": "He accepted the promotion with obvious reluctance, knowing the heavy stress involved.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_69",
@@ -687,57 +823,69 @@
     "detail": "核心搭配: be reluctant to do sth.; reluctant consent | 考点提示: 搭配 be reluctant to do sth.",
     "example": "Many employees were reluctant to adopt the new digital tracking system.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_70",
     "word": "feature",
     "phonetic": "/ˈfiːtʃə(r)/",
     "meaning": "[n. / v.] n. 特征，特色；容貌；v. 以…为特色，重点介绍",
-    "detail": "核心搭配: special / key feature; feature story; prominently feature sb. | 考点提示: 单元测试Q6核心考点",
+    "detail": "核心搭配: special / key feature; feature story; prominently feature sb. | 考点提示: 单元测试Q6核心考点 | 【U1速测Q7】conspicuous feature；U1黑体核心词",
     "example": "The spacious green gardens are a special feature of this historical university campus.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_71",
     "word": "energetic",
     "phonetic": "/ˌenəˈdʒetɪk/",
     "meaning": "[adj.] 精力充沛的，充满活力的，积极的",
-    "detail": "核心搭配: energetic youth / team; take energetic measures; remain energetic | 考点提示: 单元测试Q9核心考点；修饰人或行动",
+    "detail": "核心搭配: energetic youth / team; take energetic measures; remain energetic | 考点提示: 单元测试Q9核心考点；修饰人或行动 | competent, energetic and inspiring；U1篇章翻译第1段核心词",
     "example": "The energetic youth volunteer team has devoted plenty of time to community services.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_72",
     "word": "linger",
     "phonetic": "/ˈlɪŋɡə(r)/",
     "meaning": "[v.] 徘徊，逗留；（气味、记忆、病痛等）久久不散",
-    "detail": "核心搭配: linger on / over; linger in the mind; a lingering doubt / smile | 考点提示: 单元测试Q24核心考点，常指气味、旋律或记忆久久留存",
+    "detail": "核心搭配: linger on / over; linger in the mind; a lingering doubt / smile | 考点提示: 单元测试Q24核心考点，常指气味、旋律或记忆久久留存 | 【U1速测Q11】linger over / linger in the hallway；U1黑体核心词",
     "example": "The fragrant aroma of fresh coffee lingered in the kitchen for hours.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_73",
     "word": "relate",
     "phonetic": "/rɪˈleɪt/",
     "meaning": "[v.] 把…联系起来；叙述，讲述；产生共鸣，理解",
-    "detail": "核心搭配: relate A to B; relate to sb./sth.; closely related | 考点提示: 单元测试Q10核心考点，必背搭配 relate...to...",
+    "detail": "核心搭配: relate A to B; relate to sb./sth.; closely related | 考点提示: 单元测试Q10核心考点，必背搭配 relate...to... | 【U1小测Q14 / 速测Q22】give an account of (narrate 讲述)；【期末真题考点】2024期末Q47干扰项",
     "example": "The professor encouraged students to relate scientific theories to everyday observations.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_74",
     "word": "infinite",
     "phonetic": "/ˈɪnfɪnət/",
     "meaning": "[adj.] 无限的，无穷的，极大的",
-    "detail": "核心搭配: infinite variety; infinite patience; infinite wisdom; infinite possibilities | 考点提示: 单元测试Q1核心考点，经典搭配 infinite variety",
+    "detail": "核心搭配: infinite variety; infinite patience; infinite wisdom; infinite possibilities | 考点提示: 单元测试Q1核心考点，经典搭配 infinite variety | 【U1速测Q9】infinite space / infinite energy；U1篇章翻译核心词",
     "example": "The most amazing thing about natural ecosystems is their infinite variety.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_75",
@@ -747,27 +895,33 @@
     "detail": "核心搭配: infinitely better; infinitely superior; infinitely complex | 考点提示: 常修饰比较级表示'…得多'",
     "example": "Real-world engineering challenges are infinitely more complex than textbook examples.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_76",
     "word": "inquire",
     "phonetic": "/ɪnˈkwaɪə(r)/",
     "meaning": "[v.] 询问，打听；调查，探究",
-    "detail": "核心搭配: inquire as to / about sth.; inquire into the nature of things; inquire after sb. | 考点提示: 单元测试Q4核心考点，汉译英重点句必备：inquire into 探究事物本质",
+    "detail": "核心搭配: inquire as to / about sth.; inquire into the nature of things; inquire after sb. | 考点提示: 单元测试Q4核心考点，汉译英重点句必备：inquire into 探究事物本质 | 【U1小测Q18 / 速测Q10】inquire into the nature of things (探究事物本质)；U1篇章翻译核心词",
     "example": "In the course of seeking answers, we learned to inquire into the nature of things.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_77",
     "word": "internal",
     "phonetic": "/ɪnˈtɜːnl/",
     "meaning": "[adj.] 内部的；国内的；体内的；内在的",
-    "detail": "核心搭配: internal organs; internal market / affairs; internal structure | 考点提示: 单元测试Q17考点；反义词 external",
+    "detail": "核心搭配: internal organs; internal market / affairs; internal structure | 考点提示: 单元测试Q17考点；反义词 external | 【期末真题考点】2024期末Q57干扰项；U1核心黑体词 (internal body clock)",
     "example": "Biologists carefully examined both the external appearance and internal organs of the specimen.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_78",
@@ -777,17 +931,21 @@
     "detail": "核心搭配: external factors; external pressure; external appearance | 考点提示: 反义词 internal",
     "example": "Students should not judge a specimen merely by its external features.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_79",
     "word": "misery",
     "phonetic": "/ˈmɪzəri/",
     "meaning": "[n.] 痛苦，苦难；悲惨的境遇；穷困",
-    "detail": "核心搭配: live in misery; plunge into misery; cause sb. great misery | 考点提示: 单元测试Q21、Q34核心考点",
+    "detail": "核心搭配: live in misery; plunge into misery; cause sb. great misery | 考点提示: 单元测试Q21、Q34核心考点 | 【U1小测Q6 / 速测Q12】reduced the travelers to complete misery；【期末真题考点】2024期末Q54干扰项",
     "example": "War and natural disasters always bring untold misery to innocent civilian populations.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_80",
@@ -797,77 +955,93 @@
     "detail": "核心搭配: occasional visits; an occasional cigarette; for occasional use | 考点提示: 形近形容词，修饰名词",
     "example": "Apart from an occasional misunderstanding, the two roommates got along quite well.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_81",
     "word": "occasionally",
     "phonetic": "/əˈkeɪʒnəli/",
     "meaning": "[adv.] 偶尔，有时，间或",
-    "detail": "核心搭配: happen occasionally; occasionally feel wretched | 考点提示: 单元测试Q18考点，汉译英重点副词",
+    "detail": "核心搭配: happen occasionally; occasionally feel wretched | 考点提示: 单元测试Q18考点，汉译英重点副词 | U1黑体核心词；U1篇章翻译: Occasionally we would feel wretched",
     "example": "Occasionally we would feel wretched because we had to spend a lot of time reading the text.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_82",
     "word": "perplexity",
     "phonetic": "/pəˈpleksəti/",
     "meaning": "[n.] 困惑，迷惘，不知所措",
-    "detail": "核心搭配: with growing perplexity; in deep perplexity; resolve perplexities | 考点提示: 单元测试Q5考点，汉译英核心表达：resolve perplexities (解开困惑)",
+    "detail": "核心搭配: with growing perplexity; in deep perplexity; resolve perplexities | 考点提示: 单元测试Q5考点，汉译英核心表达：resolve perplexities (解开困惑) | 【U1小测Q24 / 速测Q13】stared in perplexity；U1篇章翻译: resolving perplexities by ourselves",
     "example": "He began counting the scales, and then, with growing perplexity, counted them a second time.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_83",
     "word": "relief",
     "phonetic": "/rɪˈliːf/",
     "meaning": "[n.] 宽慰，解脱；（痛苦/焦虑的）缓解；救济品",
-    "detail": "核心搭配: breathe a sigh of relief; to one's great relief; pain relief; disaster relief | 考点提示: 单元测试Q16考点，必背搭配 breathe a sigh of relief",
+    "detail": "核心搭配: breathe a sigh of relief; to one's great relief; pain relief; disaster relief | 考点提示: 单元测试Q16考点，必背搭配 breathe a sigh of relief | with infinite relief；U1黑体核心词",
     "example": "Hearing that all team members were safe, she breathed a deep sigh of relief.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_84",
     "word": "subsequent",
     "phonetic": "/ˈsʌbsɪkwənt/",
     "meaning": "[adj.] 随后的，后来的",
-    "detail": "核心搭配: subsequent events / developments; subsequent years; subsequent to (在…之后) | 考点提示: 单元测试Q19考点，汉译英重点词",
+    "detail": "核心搭配: subsequent events / developments; subsequent years; subsequent to (在…之后) | 考点提示: 单元测试Q19考点，汉译英重点词 | 【U1小测Q3 / 速测Q20】each subsequent log / subsequent years of study；U1篇章翻译核心词",
     "example": "This critical ability proved exceptionally useful to my subsequent years of study and work.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_85",
     "word": "venture",
     "phonetic": "/ˈventʃə(r)/",
     "meaning": "[n. / v.] n. 冒险活动，风险投资；v. 敢于去，冒…险，冒险提出",
-    "detail": "核心搭配: joint venture (合资企业); business venture; venture into / upon; venture an opinion | 考点提示: 单元测试Q25考点，搭配 venture into 勇于涉足",
+    "detail": "核心搭配: joint venture (合资企业); business venture; venture into / upon; venture an opinion | 考点提示: 单元测试Q25考点，搭配 venture into 勇于涉足 | 【U1小测Q1 / 速测Q21】dare to do/say sth.；Nothing ventured, nothing gained；【期末真题考点】2024期末Q46干扰项",
     "example": "The explorers decided to venture into the uncharted jungle despite severe storm warnings.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_86",
     "word": "compress",
     "phonetic": "/kəmˈpres/ (v.) /ˈkɒmpres/ (n.)",
     "meaning": "[v. / n.] v. 压缩，压紧；精简；n. 敷布，止血垫",
-    "detail": "核心搭配: compress data; compress air; cold / hot compress; compress into | 考点提示: 题集选项高频词",
+    "detail": "核心搭配: compress data; compress air; cold / hot compress; compress into | 考点提示: 题集选项高频词 | 【U1小测Q9】compress = squeeze (挤压，压缩)；课本U1白体六级★词",
     "example": "The author managed to compress an entire historical era into a concise 200-page overview.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_87",
     "word": "annoy",
     "phonetic": "/əˈnɔɪ/",
     "meaning": "[v.] 使恼怒，打扰，使烦恼",
-    "detail": "核心搭配: annoy sb.; be annoyed by / at / with | 考点提示: 动词原形",
+    "detail": "核心搭配: annoy sb.; be annoyed by / at / with | 考点提示: 动词原形 | 【期末真题考点】2024期末Q44干扰项；U1篇章翻译: even a bit annoyed；U1核心黑体词",
     "example": "The constant background buzzing sound began to annoy the students in the library.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_88",
@@ -877,7 +1051,9 @@
     "detail": "核心搭配: be / feel annoyed at / with; visibly annoyed | 考点提示: 单元测试Q27考点，汉译英重点词",
     "example": "Sometimes we felt wretched and even a bit annoyed because we were left to our own devices.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_89",
@@ -887,17 +1063,21 @@
     "detail": "核心搭配: preservative fluid; fluid motion / handwriting; body fluids | 考点提示: 课文与题集高频词",
     "example": "The specimen jar was filled with a special preserving fluid to protect the fish tissues.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_90",
     "word": "fragrant",
     "phonetic": "/ˈfreɪɡrənt/",
     "meaning": "[adj.] 芳香的，香气宜人的",
-    "detail": "核心搭配: fragrant flowers / tea; a fragrant scent / aroma | 考点提示: 派生词：fragrance (n. 芳香，香水)",
+    "detail": "核心搭配: fragrant flowers / tea; a fragrant scent / aroma | 考点提示: 派生词：fragrance (n. 芳香，香水) | 【U1小测Q15】pleasant-smelling (芬芳的)；课本U1斜体六级★词",
     "example": "The garden was filled with the delightful fragrance of blooming jasmine.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_91",
@@ -907,7 +1087,9 @@
     "detail": "核心搭配: fringed with trees; long-fringed eyelashes; fringed rug | 考点提示: 课文描写词汇",
     "example": "The ancient lake was beautifully fringed with dense willow trees and wild reeds.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_92",
@@ -917,7 +1099,9 @@
     "detail": "核心搭配: mute companion (无声伴侣); remain mute; mute the television | 考点提示: 课文核心意象：mute companion 指实验台上的死鱼",
     "example": "For three consecutive days, the dead fish served as his only mute companion in the lab.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_93",
@@ -927,7 +1111,9 @@
     "detail": "核心搭配: sacred duty / right; sacred cow (不可触及的事物); hold sth. sacred | 考点提示: 近义词：holy, solemn",
     "example": "Scholars consider the pursuit of objective truth to be a sacred responsibility.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_94",
@@ -937,17 +1123,21 @@
     "detail": "核心搭配: career / academic aspirations; have high aspirations; fulfill one's aspirations | 考点提示: 近义词：ambition, goal",
     "example": "Young students entered the research institute with high aspirations to conquer cancer.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_95",
     "word": "earnestly",
     "phonetic": "/ˈɜːnɪstli/",
     "meaning": "[adv.] 认真地，诚挚地，由衷地，恳切地",
-    "detail": "核心搭配: earnestly requested; listen / speak earnestly; earnestly hope | 考点提示: 单元测试Q2核心考点，正式客套邀请常用",
+    "detail": "核心搭配: earnestly requested; listen / speak earnestly; earnestly hope | 考点提示: 单元测试Q2核心考点，正式客套邀请常用 | 【U1小测Q11】working hard in earnest；U1篇章翻译: do my work earnestly",
     "example": "You are earnestly requested to attend the upcoming academic symposium on time.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_96",
@@ -957,7 +1147,9 @@
     "detail": "核心搭配: in earnest (认真地，严肃地); an earnest young scholar; earnest endeavor | 考点提示: 核心成语：in earnest 认真地",
     "example": "When the semester began in earnest, students were expected to conduct independent research.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_97",
@@ -967,57 +1159,69 @@
     "detail": "核心搭配: forgo one's usual break; forgo an opportunity; forgo leisure time | 考点提示: 词汇速测(Q27/Ans27) [模块一：大纲核心高频词汇]",
     "example": "To meet the deadline, the team decided to forgo its usual afternoon break.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 1",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_98",
     "word": "hop",
     "phonetic": "/hɒp/",
     "meaning": "[v./n.] 快速跳上/跳进；单脚跳；快速移动",
-    "detail": "核心搭配: hop in (跳进车内/迅速加入); hop on a bus; hop from one app to another | 考点提示: 单元测试(Q32) [模块二：题集考点与核心拓展]",
+    "detail": "核心搭配: hop in (跳进车内/迅速加入); hop on a bus; hop from one app to another | 考点提示: 单元测试(Q32) [模块二：题集考点与核心拓展] | 【U2黑体核心】hop on a bus / hop in (U2 Pract. 1.8)；U2 Text A第1段",
     "example": "The ocean may be a little colder than usual, but I think you might still be able to hop in.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_99",
     "word": "out of touch",
     "phonetic": "/aʊt əv tʌtʃ/",
     "meaning": "[phrase] 脱节，失去联系；不了解实际情况",
-    "detail": "核心搭配: feel isolated and out of touch; be out of touch with reality | 考点提示: 单元测试(Q16) [模块二：题集考点与核心拓展]",
+    "detail": "核心搭配: feel isolated and out of touch; be out of touch with reality | 考点提示: 单元测试(Q16) [模块二：题集考点与核心拓展] | 【U2黑体核心】so out of touch that they thought rice grew on trees (U2篇章翻译)",
     "example": "Telecommuting makes many employees feel isolated and out of touch, leading to decreased motivation.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_100",
     "word": "in public",
     "phonetic": "/ɪn ˈpʌblɪk/",
     "meaning": "[phrase] 当众，公开地（与 in private 相对）",
-    "detail": "核心搭配: appear in public; speak in public; in public life | 考点提示: 单元测试(Q23) [模块二：题集考点与核心拓展]",
+    "detail": "核心搭配: appear in public; speak in public; in public life | 考点提示: 单元测试(Q23) [模块二：题集考点与核心拓展] | 【U2黑体核心】behave in public (U2 Pract. 1.2)",
     "example": "Camilla was terrified when she first began appearing in public with Charles.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_101",
     "word": "urgent",
     "phonetic": "/ˈɜːdʒənt/",
     "meaning": "[adj.] 紧急的，迫切的",
-    "detail": "核心搭配: in urgent need of; urgent emails / deadline; urgent matters | 考点提示: 单元测试(Q19) / 课件(P9) [模块二：题集考点与核心拓展]",
+    "detail": "核心搭配: in urgent need of; urgent emails / deadline; urgent matters | 考点提示: 单元测试(Q19) / 课件(P9) [模块二：题集考点与核心拓展] | 【U2黑体核心】raise awareness of how urgent it is (U2 Pract. 3.2)",
     "example": "A government official said the authorities were in urgent need of tents, medical personnel and equipment.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_102",
     "word": "environmental",
     "phonetic": "/ɪnˌvaɪrənˈmentl/",
     "meaning": "[adj.] 自然环境的，环境的",
-    "detail": "核心搭配: environmental pressure; environmental protection; environmental damage | 考点提示: 单元测试(Q2) [模块二：题集考点与核心拓展]",
+    "detail": "核心搭配: environmental pressure; environmental protection; environmental damage | 考点提示: 单元测试(Q2) [模块二：题集考点与核心拓展] | 【U2黑体核心】environmental issues / pressure",
     "example": "Experts said the government had been forced to develop new energy due to shortages of resources and environmental pressure.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_103",
@@ -1027,7 +1231,9 @@
     "detail": "核心搭配: down a drink; down a cup of coffee; down a glass of water | 考点提示: 课件(P4, P10) [模块三：动作与主题辨析组]",
     "example": "Grab a piece of toast and down a cup of coffee while checking the weather and traffic.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_104",
@@ -1037,7 +1243,9 @@
     "detail": "核心搭配: swallow food or drink quickly in large mouthfuls; gulp down water | 考点提示: 课件(P4) [模块三：动作与主题辨析组]",
     "example": "He gulped down the medicine and rushed out the door.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_105",
@@ -1047,7 +1255,9 @@
     "detail": "核心搭配: eat food very quickly, often because hungry; wolf down a burger | 考点提示: 课件(P4) [模块三：动作与主题辨析组]",
     "example": "The boy wolfed down three slices of pizza in two minutes.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_106",
@@ -1057,7 +1267,9 @@
     "detail": "核心搭配: eat quickly, putting large amounts into mouth; shovel food in | 考点提示: 课件(P4) [模块三：动作与主题辨析组]",
     "example": "He barely tasted his lunch, just shoveling down the rice to get back to his desk.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_107",
@@ -1067,7 +1279,9 @@
     "detail": "核心搭配: hurry home; hurry through breakfast; in a hurry | 考点提示: 课件(P6, P10) [模块三：动作与主题辨析组]",
     "example": "We hurried them through breakfast so they wouldn't miss the school bus.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_108",
@@ -1077,7 +1291,9 @@
     "detail": "核心搭配: rush your work; rush hour; in a rush | 考点提示: 课件(P6) [模块三：动作与主题辨析组]",
     "example": "Don't rush your work, or you are more likely to make careless mistakes.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_109",
@@ -1087,7 +1303,9 @@
     "detail": "核心搭配: sprint for the bus; sprint to the finish line; 100m sprint | 考点提示: 课件(P6) [模块三：动作与主题辨析组]",
     "example": "She sprinted for the bus just as the driver was closing the doors.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_110",
@@ -1097,17 +1315,21 @@
     "detail": "核心搭配: race against time / against the clock; rat race | 考点提示: 课件(P6) [模块三：动作与主题辨析组]",
     "example": "He raced against the clock to complete the project before the midnight deadline.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_111",
     "word": "zoom",
     "phonetic": "/zuːm/",
     "meaning": "[v.] 呼啸飞驰，疾速掠过",
-    "detail": "核心搭配: zoom past; zoom through each day; zoom along the highway | 考点提示: 课件(P6) [模块三：动作与主题辨析组]",
+    "detail": "核心搭配: zoom past; zoom through each day; zoom along the highway | 考点提示: 课件(P6) [模块三：动作与主题辨析组] | 【U2小测Q18】move along very quickly；课本U2白体六级★词",
     "example": "In our modern routine, we find ourselves zooming through each day without reflection.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_112",
@@ -1117,7 +1339,9 @@
     "detail": "核心搭配: hightail it home / out of there; informal for leaving quickly | 考点提示: 课件(P6) [模块三：动作与主题辨析组]",
     "example": "As soon as the bell rang, the students hightailed it home for the holiday.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_113",
@@ -1127,7 +1351,9 @@
     "detail": "核心搭配: quicken one's pace; quicken one's heartbeat; quicken the tempo | 考点提示: 课件(P8) [模块三：动作与主题辨析组]",
     "example": "The lively music quickened the tempo of the entire party.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_114",
@@ -1137,7 +1363,9 @@
     "detail": "核心搭配: crank up the speed / volume / pressure; crank sth. to a level | 考点提示: 课件(P8) [模块三：动作与主题辨析组]",
     "example": "The factory cranked up production to meet the sudden surge in holiday orders.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_115",
@@ -1147,7 +1375,9 @@
     "detail": "核心搭配: speed up the pace; a general speed-up of society | 考点提示: 课件(P8) [模块三：动作与主题辨析组]",
     "example": "Technological innovations have led to a noticeable speed-up in our daily routines.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_116",
@@ -1157,7 +1387,9 @@
     "detail": "核心搭配: rev up an engine; rev up the economy; rev up marketing efforts | 考点提示: 课件(P8) [模块三：动作与主题辨析组]",
     "example": "The company revved up its promotional campaign right before the double eleven shopping festival.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_117",
@@ -1167,7 +1399,9 @@
     "detail": "核心搭配: accelerate the process of change; accelerate economic growth | 考点提示: 课件(P8) [模块三：动作与主题辨析组]",
     "example": "Digital tools have accelerated the pace at which business communication happens.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_118",
@@ -1177,7 +1411,9 @@
     "detail": "核心搭配: timekeeping device; electronic device; a device for measuring time | 考点提示: 课件(P28) [模块三：动作与主题辨析组]",
     "example": "A clock is a traditional timekeeping device, whereas a smartphone is a multi-purpose tool.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_119",
@@ -1187,7 +1423,9 @@
     "detail": "核心搭配: electronic gadget; handy gadget; smartwatch as a gadget | 考点提示: 课件(P28) [模块三：动作与主题辨析组]",
     "example": "A smartwatch is a useful gadget, but having too many gadgets can be distracting.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_120",
@@ -1197,7 +1435,9 @@
     "detail": "核心搭配: mechanical contrivances; deliberate contrivance | 考点提示: 课件(P28, P29) [模块三：动作与主题辨析组]",
     "example": "Instead of following natural rhythms, humanity is controlled by mechanical contrivances.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_121",
@@ -1207,7 +1447,9 @@
     "detail": "核心搭配: hackathon (黑客松); readathon (阅读马拉松); exam-athon (备考连轴转) | 考点提示: 课件(P18) [模块三：动作与主题辨析组]",
     "example": "The week before final exams always feels like an exhausting exam-athon.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_122",
@@ -1217,7 +1459,9 @@
     "detail": "核心搭配: fulfill one's potential; a fulfilling life; sense of fulfillment | 考点提示: 课件(P1, P3) [模块三：动作与主题辨析组]",
     "example": "Why life in the fast lane fails to fulfill us: the faster we go, the further behind we fall.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_123",
@@ -1227,7 +1471,9 @@
     "detail": "核心搭配: life in the fast lane; fast-lane lifestyle | 考点提示: 课件(P1, P2) [模块三：动作与主题辨析组]",
     "example": "To live in the fast lane means leading a busy, exciting, and sometimes exhausting existence.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_124",
@@ -1237,37 +1483,45 @@
     "detail": "核心搭配: the proliferation of apps/devices/innovations; proliferate rapidly | 考点提示: 课件(P7) [模块三：动作与主题辨析组]",
     "example": "We have witnessed a proliferation of time-saving innovations that keep us busier than ever.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_125",
     "word": "activist / advocate",
     "phonetic": "/ˈæktɪvɪst/ / /ˈædvəkeɪt/",
     "meaning": "[n./v.] 社会活动家 / 提倡，拥护者",
-    "detail": "核心搭配: social activist; advocate for change; advocate slower living | 考点提示: 课件(P12) [模块三：动作与主题辨析组]",
+    "detail": "核心搭配: social activist; advocate for change; advocate slower living | 考点提示: 课件(P12) [模块三：动作与主题辨析组] | 【U2小测Q17】Work to improve conditions in prisons（社会活动家）；课本U2白体四级词",
     "example": "Even activists who advocate for simple living cannot deny the allure of technological speed.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_126",
     "word": "swamp / swamped",
     "phonetic": "/swɒmp/",
     "meaning": "[n./adj.] 沼泽；应接不暇的，被繁重任务淹没的",
-    "detail": "核心搭配: be swamped with work/emails; stuck in a swamp | 考点提示: 课件(P15) [模块三：动作与主题辨析组]",
+    "detail": "核心搭配: be swamped with work/emails; stuck in a swamp | 考点提示: 课件(P15) [模块三：动作与主题辨析组] | 【U2小测Q1】juggling multiple urgent projects and feeling overwhelmed；课本U2白体六级★词",
     "example": "I'm completely swamped with coursework this semester and barely have time to breathe.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_127",
     "word": "endurance / endure",
     "phonetic": "/ɪnˈdjʊərəns/ / /ɪnˈdjʊə/",
     "meaning": "[n./v.] 耐力，持久力 / 忍受，经受",
-    "detail": "核心搭配: physical endurance; endure hardship; test one's endurance | 考点提示: 课件(P17) [模块三：动作与主题辨析组]",
+    "detail": "核心搭配: physical endurance; endure hardship; test one's endurance | 考点提示: 课件(P17) [模块三：动作与主题辨析组] | 【U2小测Q2】the power to withstand something challenging；课本U2 Text A: endurance event",
     "example": "Running a marathon or finishing an exam-athon requires great mental and physical endurance.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_128",
@@ -1277,7 +1531,9 @@
     "detail": "核心搭配: a chorus of criticism/disapproval/praise; in chorus | 考点提示: 课件(P24) [模块三：动作与主题辨析组]",
     "example": "There was a rising chorus of criticism from social critics against the idea that faster is always better.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_129",
@@ -1287,7 +1543,9 @@
     "detail": "核心搭配: an organized person; keep things organized; organized schedule | 考点提示: 课件(P25) [模块三：动作与主题辨析组]",
     "example": "We have become more organized, yet less spontaneous and joyful in our daily experiences.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_130",
@@ -1297,7 +1555,9 @@
     "detail": "核心搭配: punctuated by phone alerts / bursts of laughter / delivery calls | 考点提示: 课件(P27, P29) [模块三：动作与主题辨析组]",
     "example": "Humanity created an artificial time environment punctuated by mechanical contrivances and electronic impulses.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_131",
@@ -1307,7 +1567,9 @@
     "detail": "核心搭配: live in an artificial time environment; contrast with natural rhythms | 考点提示: 课件(P29) [模块三：动作与主题辨析组]",
     "example": "Instead of living by sunrise and sunset, we dwell in an artificial time environment regulated by clocks.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_132",
@@ -1317,7 +1579,9 @@
     "detail": "核心搭配: under the banner of progress / efficiency / science | 考点提示: 课件(P31) [模块三：动作与主题辨析组]",
     "example": "Many questionable lifestyle changes have been promoted under the banner of modern efficiency.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_133",
@@ -1327,7 +1591,9 @@
     "detail": "核心搭配: approach to life; a balanced approach; personal approach | 考点提示: 课件(P32) [模块三：动作与主题辨析组]",
     "example": "Your approach to life is a personal preference: slow contemplation or fast-lane hustle.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_134",
@@ -1337,7 +1603,9 @@
     "detail": "核心搭配: bob up and down the aisle; talking heads bobbing | 考点提示: 课件(P19) [模块三：动作与主题辨析组]",
     "example": "Two talking heads bobbing up and down the aisle showed two people together physically but disconnected mentally.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_135",
@@ -1347,7 +1615,9 @@
     "detail": "核心搭配: escape / get out of / leave the rat race; trapped in the rat race | 考点提示: 课件(P21) [模块四：时代热词与数字压力]",
     "example": "Many young professionals dream of escaping the rat race and returning to a simpler rural lifestyle.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_136",
@@ -1357,7 +1627,9 @@
     "detail": "核心搭配: overlap with rat race; everyone works harder for little gain | 考点提示: 课件(P21) [模块四：时代热词与数字压力]",
     "example": "Neijuan describes an environment where everyone puts in more effort, but no one gains much more.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_137",
@@ -1367,7 +1639,9 @@
     "detail": "核心搭配: Hustle culture makes rest feel lazy; glamorize overtime | 考点提示: 课件(P22) [模块四：时代热词与数字压力]",
     "example": "Hustle culture praises the person who sleeps four hours a night and works nonstop.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_138",
@@ -1377,7 +1651,9 @@
     "detail": "核心搭配: Grind culture praises nonstop work; daily grind | 考点提示: 课件(P22) [模块四：时代热词与数字压力]",
     "example": "Young workers are pushing back against grind culture in pursuit of better work-life balance.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_139",
@@ -1387,7 +1663,9 @@
     "detail": "核心搭配: academic arms race; tutoring has become an arms race | 考点提示: 课件(P22) [模块四：时代热词与数字压力]",
     "example": "After-school tutoring has turned into an arms race among anxious parents.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_140",
@@ -1397,7 +1675,9 @@
     "detail": "核心搭配: lead to a race to the bottom; price war as a race to the bottom | 考点提示: 课件(P22) [模块四：时代热词与数字压力]",
     "example": "Unregulated overtime and price dumping create a destructive race to the bottom.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_141",
@@ -1407,7 +1687,9 @@
     "detail": "核心搭配: stuck on a competitive treadmill; run on a treadmill | 考点提示: 课件(P22) [模块四：时代热词与数字压力]",
     "example": "College applicants often feel trapped on a competitive treadmill where standards keep rising.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_142",
@@ -1417,7 +1699,9 @@
     "detail": "核心搭配: an always-on workplace culture; expect 24/7 availability | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "The always-on culture blurred the boundary between professional obligations and personal time.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_143",
@@ -1427,7 +1711,9 @@
     "detail": "核心搭配: be constantly reachable; pressure to be reachable | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Smartphones have made employees constantly reachable, even during family dinners and weekends.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_144",
@@ -1437,7 +1723,9 @@
     "detail": "核心搭配: receive after-hours messages; reply to after-hours emails | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Receiving after-hours messages from supervisors is a major source of employee burnout.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_145",
@@ -1447,7 +1735,9 @@
     "detail": "核心搭配: expect an instant response; demand instant responses | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Fast messaging creates an expectation of an instant response to every ping.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_146",
@@ -1457,7 +1747,9 @@
     "detail": "核心搭配: suffer from notification fatigue; silence notifications | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Constant pop-ups from shopping and social media apps result in severe notification fatigue.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_147",
@@ -1467,7 +1759,9 @@
     "detail": "核心搭配: experience digital overload; combat digital overload | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Students feeling digital overload are encouraged to take a weekly digital detox.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_148",
@@ -1477,7 +1771,9 @@
     "detail": "核心搭配: exercise the right to disconnect; enact right-to-disconnect laws | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Several countries have passed laws granting workers the right to disconnect after office hours.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_149",
@@ -1487,7 +1783,9 @@
     "detail": "核心搭配: escalating response-time expectations; manage client expectations | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "Unrealistic response-time expectations make people anxious when an email isn't answered in minutes.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_150",
@@ -1497,7 +1795,9 @@
     "detail": "核心搭配: a ticking countdown timer; countdown timers on shopping sites | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "E-commerce websites use countdown timers to induce panic buying before a sale ends.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_151",
@@ -1507,7 +1807,9 @@
     "detail": "核心搭配: turn off read receipts; seen status on messaging apps | 考点提示: 课件(P30) [模块四：时代热词与数字压力]",
     "example": "The read receipt feature can cause social anxiety when a message shows 'Seen' with no reply.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_152",
@@ -1517,7 +1819,9 @@
     "detail": "核心搭配: set firm limits on screen time; set limits on overtime | 考点提示: 课件(P33) [模块四：时代热词与数字压力]",
     "example": "It is essential to set firm limits on work messages after 10 p.m. to guarantee restorative sleep.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_153",
@@ -1527,7 +1831,9 @@
     "detail": "核心搭配: scale back one's schedule; scale back weekend plans | 考点提示: 课件(P33) [模块四：时代热词与数字压力]",
     "example": "To relieve mental exhaustion, we decided to scale back our ambitious weekend schedule.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_154",
@@ -1537,17 +1843,21 @@
     "detail": "核心搭配: clear a spot on your calendar for hobbies / exercise | 考点提示: 课件(P33) [模块四：时代热词与数字压力]",
     "example": "Don't wait for free time to happen—clear a spot on your calendar for daily physical exercise.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_155",
     "word": "squeeze in",
     "phonetic": "/skwiːz ɪn/",
     "meaning": "[phr v.] 挤出时间做，强塞进忙碌日程中",
-    "detail": "核心搭配: squeeze in a workout; squeeze in a ten-minute walk | 考点提示: 课件(P33) [模块四：时代热词与数字压力]",
+    "detail": "核心搭配: squeeze in a workout; squeeze in a ten-minute walk | 考点提示: 课件(P33) [模块四：时代热词与数字压力] | 【U2小测Q9考原词 squeeze】compress / force into a small space；U2黑体核心家族",
     "example": "My schedule was packed, but I managed to squeeze in a ten-minute walk between two meetings.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_156",
@@ -1557,7 +1867,9 @@
     "detail": "核心搭配: buy time for negotiations; buy extra time | 考点提示: 课件(P34) [模块四：时代热词与数字压力]",
     "example": "The defense attorney asked for a two-week postponement to buy time to interview new witnesses.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_157",
@@ -1567,7 +1879,9 @@
     "detail": "核心搭配: budget your time wisely; time budget | 考点提示: 课件(P34) [模块四：时代热词与数字压力]",
     "example": "Students who budget their time before exam week rarely find themselves cramming overnight.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_158",
@@ -1577,7 +1891,9 @@
     "detail": "核心搭配: run out of time on the exam; running out of time | 考点提示: 课件(P34) [模块四：时代热词与数字压力]",
     "example": "I had to guess the last five questions because I ran out of time.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_159",
@@ -1587,7 +1903,9 @@
     "detail": "核心搭配: time-saving device / innovation; time-saving technology | 考点提示: 课件(P7, P34) [模块四：时代热词与数字压力]",
     "example": "Paradoxically, every time-saving device we adopt seems to make our lives feel more rushed.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_160",
@@ -1597,7 +1915,9 @@
     "detail": "核心搭配: a grueling schedule; grueling training; grueling journey | 考点提示: 单元测试(Q33干扰项) [模块五：题集重要干扰与对比词]",
     "example": "After a grueling day of meetings and lab work, she collapsed onto her bed.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_161",
@@ -1607,7 +1927,9 @@
     "detail": "核心搭配: undeniable fact; undeniable truth; undeniable talent | 考点提示: 单元测试(Q33干扰项) [模块五：题集重要干扰与对比词]",
     "example": "It is an undeniable fact that digital devices have revolutionized modern communication.",
     "slashed": true,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_162",
@@ -1617,7 +1939,9 @@
     "detail": "核心搭配: a pleasurable pastime; favorite pastime; outdoor pastime | 考点提示: 单元测试(Q22干扰项) / 教材原文 [模块五：题集重要干扰与对比词]",
     "example": "Reading a physical book in a sunlit corner used to be his favorite weekend pastime.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_163",
@@ -1627,7 +1951,9 @@
     "detail": "核心搭配: deep meditation; practice meditation; silent meditation | 考点提示: 单元测试(Q8干扰项) [模块五：题集重要干扰与对比词]",
     "example": "A few minutes of quiet meditation each morning can help calm an anxious mind.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_164",
@@ -1637,27 +1963,33 @@
     "detail": "核心搭配: walk down the aisle; bookstore aisle; aisle seat | 考点提示: 单元测试(Q22干扰项) / 课件(P19) [模块五：题集重要干扰与对比词]",
     "example": "Two friends were scanning book titles while walking down the crowded bookstore aisle.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_165",
     "word": "errand",
     "phonetic": "/ˈerənd/",
     "meaning": "[n.] 差事，跑腿日常事务",
-    "detail": "核心搭配: run errands; daily errands; on an errand | 考点提示: 单元测试(Q24干扰项) [模块五：题集重要干扰与对比词]",
+    "detail": "核心搭配: run errands; daily errands; on an errand | 考点提示: 单元测试(Q24干扰项) [模块五：题集重要干扰与对比词] | 【U2小测Q11】a trip to the post office（短程差使）；课本U2白体六级★词",
     "example": "He spent Saturday morning running errands: picking up dry cleaning and buying groceries.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_166",
     "word": "comical",
     "phonetic": "/ˈkɒmɪkl/",
     "meaning": "[adj.] 滑稽好笑的，古怪可笑的",
-    "detail": "核心搭配: a comical sight; comical expression | 考点提示: 单元测试(Q25干扰项) [模块五：题集重要干扰与对比词]",
+    "detail": "核心搭配: a comical sight; comical expression | 考点提示: 单元测试(Q25干扰项) [模块五：题集重要干扰与对比词] | 【U2小测Q12】a joke that delights its audience（滑稽可笑的）；课本U2白体六级★词",
     "example": "The cat looked comical trying to squeeze itself into a tiny cardboard shoebox.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_167",
@@ -1667,7 +1999,9 @@
     "detail": "核心搭配: liberal translation (意译); liberal arts; liberal attitude | 考点提示: 单元测试(Q29对比考点) [模块五：题集重要干扰与对比词]",
     "example": "A successful translator balances literal accuracy with a smooth, liberal rendering of idiom.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
   },
   {
     "id": "midterm_168",
@@ -1677,6 +2011,572 @@
     "detail": "核心搭配: deteriorate rapidly; deteriorating quality of life; health deteriorates | 考点提示: 单元测试(Q12题干核心词) [模块五：题集重要干扰与对比词]",
     "example": "In trying to cram so much into our lives, we are actually deteriorating the quality of those lives.",
     "slashed": false,
-    "example_trans": ""
+    "example_trans": "",
+    "source": "原半期考 · Unit 2",
+    "status_updated_at": 0
+  },
+  {
+    "word": "draw on",
+    "phonetic": "/drɔː ɒn/",
+    "meaning": "[phr v.] 利用，凭借，动用（经验、资源等）",
+    "detail": "【Unit 1 黑体核心词组 / 速测Q17】= use as a resource | 教材P14开篇名句: critical thinking drawing on close observation; Key Cloze 9: draw on support from followers",
+    "example": "Today educators stress critical thinking drawing on close observation.",
+    "example_trans": "当今的教育工作者强调以细致观察为基础的批判性思维。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_169",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "in search of",
+    "phonetic": "/ɪn sɜːtʃ ɒv/",
+    "meaning": "[phrase] 寻找，搜寻，追求",
+    "detail": "【Unit 1 黑体核心词组 / U1篇章翻译】= looking for | 【期末真题考点】2024期末Q59干扰项，注意区分 in search of (寻找) / by virtue of (凭借) / along with (连同) / in contrast to (对比)",
+    "example": "But the time spent in search of answers and resolving perplexities by ourselves was not wasted.",
+    "example_trans": "但花在自己寻找答案、解决困惑上的时间并没有白费。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_170",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "all over",
+    "phonetic": "/ɔːl ˈəʊvə/",
+    "meaning": "[phrase] 到处，处处，遍及；完全结束",
+    "detail": "【Unit 1 黑体核心词组 / U1篇章翻译】= everywhere | Text A: my specimen was dry all over; U1篇章翻译: with confidence written all over her face",
+    "example": "She was competent, energetic and inspiring, with confidence written all over her face.",
+    "example_trans": "她能力出众、精力充沛且富有鼓舞性，脸上洋溢着自信。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_171",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "turn over",
+    "phonetic": "/tɜːn ˈəʊvə/",
+    "meaning": "[phr v.] 把……翻来翻去，翻转；移交",
+    "detail": "【Unit 1 黑体核心词组 / 速测Q19-20】Unit 1 Usage 重点考 turn + 介/副词辨析：turn over (翻转查看) vs. turn in (上交) vs. turn up (出现/调高) vs. turn down (拒绝) vs. turn out (结果证明)",
+    "example": "The archaeologist carefully turned over the stone to examine the markings on its underside.",
+    "example_trans": "考古学家小心翼翼地把石头翻过来，查看底面的刻痕。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_172",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "put away",
+    "phonetic": "/pʊt əˈweɪ/",
+    "meaning": "[phr v.] 把……收起，放好；攒下，存起",
+    "detail": "【Unit 1 黑体核心词组】= put sth. in the place where it is usually kept | Text A原句: put away your fish and go home; Pract. 2: put away all the decorations",
+    "example": "I decided to put away all the decorations right after the party because we had to leave early the next morning.",
+    "example_trans": "聚会一结束我就决定把所有装饰品收好，因为第二天一早我们得早起上班。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_173",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "leave sb. to one's own devices",
+    "phonetic": "",
+    "meaning": "[idiom] 听任某人自便，放手让某人自己想办法解决",
+    "detail": "【Unit 1 黑体核心习语 / 速测Q17-18 / U1篇章翻译】= allow sb. to deal with problems unaided | 高频考点：teach/guide by leaving students to their own devices (不包办代替，锻炼独立思考)",
+    "example": "Nature magically stimulates children’s imaginations; their level of inventiveness seems to explode when they are left to their own devices.",
+    "example_trans": "大自然会神奇地激发孩子们的想象力；当放手让他们自己摸索时，他们的创造力仿佛会爆发出来。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_174",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "part with",
+    "phonetic": "/pɑːt wɪð/",
+    "meaning": "[phr v.] 放弃，舍弃，割舍；与（心爱之物/钱财）分开",
+    "detail": "【Unit 1 黑体核心词组 / 速测Q18-19 / U1篇章翻译】= give away; stop having | 【期末真题考点】2024期末Q56干扰项！注意 part with + 物/钱财/人（含不舍意味）",
+    "example": "So it was with great reluctance that I parted with my Chinese teacher and advanced to the next grade.",
+    "example_trans": "因此，我怀着万分不舍的心情与语文老师作别，升入了下一年级。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_175",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "point out",
+    "phonetic": "/pɔɪnt aʊt/",
+    "meaning": "[phr v.] 指出，指明，把注意力引向",
+    "detail": "【Unit 1 黑体核心词组】= direct sb.'s attention to; specify | Text A: I was bidden to point out the resemblances and differences between the two",
+    "example": "Some economists have pointed out that low inflation is not necessarily a good thing given high unemployment.",
+    "example_trans": "一些经济学家指出，在当前高失业率的背景下，低通胀未必是一件好事。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_176",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "cordial",
+    "phonetic": "/ˈkɔːdɪəl/",
+    "meaning": "[adj.] 热忱的，诚挚友好的",
+    "detail": "【Unit 1 小测Q2原题】cordial means: warm（热情友好的）| 课本U1白体六级★词；搭配 cordial greeting / cordial relations",
+    "example": "The cordial greeting from the Professor the next morning was reassuring.",
+    "example_trans": "第二天早晨教授热忱的问候令我倍感安心。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_177",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "rehearsal",
+    "phonetic": "/rɪˈhɜːsl/",
+    "meaning": "[n.] 详述，复述；排练，预演",
+    "detail": "【Unit 1 小测Q7原题】For which of the following would there most likely be a rehearsal? -> A. a play（戏剧排练）| Text A作“详述”(brief rehearsal of the structure)；课本U1白体六级★词",
+    "example": "She listened attentively to my brief rehearsal of the features I thought were the most visible in the creature.",
+    "example_trans": "她聚精会神地听我简短详述我所发现的这个生物最显著的特征。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_178",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "ardent",
+    "phonetic": "/ˈɑːdənt/",
+    "meaning": "[adj.] 热情的，热切的，热心的",
+    "detail": "【Unit 1 小测Q10原题】ardent means: characterized by strong enthusiasm | 课本U1白体六级★词；常见搭配 an ardent entomologist / ardent supporter",
+    "example": "Still I was conscious of a passing feeling of disappointment, for gazing at a fish did not commend itself to an ardent entomologist.",
+    "example_trans": "尽管如此，我还是感到一丝淡淡的失望，因为盯着一条鱼看实在难以引起一位满怀热忱的昆虫学家的兴趣。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_179",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "exhortation",
+    "phonetic": "/ˌegzɔːˈteɪʃən/",
+    "meaning": "[n.] 劝勉，恳切劝告，告诫",
+    "detail": "【Unit 1 小测Q13原题】exhortation means: an earnest attempt at persuasion | 派生词: exhort (v.) 恳切劝告/鼓励；课本U1斜体词",
+    "example": "Agassiz’s training in the method of observing facts was ever accompanied by the urgent exhortation not to be content with them.",
+    "example_trans": "阿加西兹在观察事实的方法训练中，始终伴随着“切勿满足于现有发现”的殷切告诫。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_180",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "discourse",
+    "phonetic": "/dɪsˈkɔːs/",
+    "meaning": "[v./n.] 演说，论述，交谈；话语，论著",
+    "detail": "【Unit 1 小测Q16原题】discourse means to: talk about | 课本U1白体六级★词；搭配 discourse upon/on + 话题 (侃侃而谈/深入论述)",
+    "example": "After he had discoursed most happily and enthusiastically upon the importance of this point, I ventured to ask what I should do next.",
+    "example_trans": "在他兴致勃勃地深入探讨了这一点的重要性之后，我冒昧地问接下来该做什么。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_181",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "framework",
+    "phonetic": "/ˈfreɪmwɜːk/",
+    "meaning": "[n.] 框架，架构，骨架；体系结构",
+    "detail": "【Unit 1 小测Q19原题】Which of these is a framework? -> D. a bicycle rack（结构支架）| 课本U1白体四级词；bony framework (骨骼框架) / legal framework (法律框架)",
+    "example": "He examined both the internal organs and the bony framework of the specimen with great patience.",
+    "example_trans": "他极其耐心地仔细审视了标本的内脏与骨骼架构。",
+    "source": "Unit 1 补漏 · 黑体/小测",
+    "id": "midterm_182",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "meaning": "[n.] 约会，预约；任命，委任",
+    "detail": "【Unit 2 黑体核心词 / 小测Q6】appointment means: a meeting arranged in advance | 【期末真题考点】2024期末Q55干扰项！搭配 make/keep/cancel an appointment; by appointment",
+    "example": "He ran to catch the bus and got to his dentist’s appointment just on time.",
+    "example_trans": "他跑着去赶公交车，正好准时赶上了牙医的预约。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_183",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "meaning": "[n.] 有价值的人、物或品质；资产，财富，优势",
+    "detail": "【Unit 2 黑体核心词 / 小测Q10】asset means: a useful or valuable quality | 【期末真题考点】2024期末Q55原题答案：Lucid waters and lush mountains are invaluable assets.（绿水青山就是金山银山/宝贵财富）",
+    "example": "Think of your cover letter as a tool to show why you would be an invaluable asset to the company.",
+    "example_trans": "把你的求职信当作向潜在雇主展示你为何能成为公司宝贵人才的工具。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_184",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "cram",
+    "phonetic": "/kræm/",
+    "meaning": "[v.] 把……塞满，挤满；临时抱佛脚，突击死记硬背",
+    "detail": "【Unit 2 黑体核心词★ / 小测Q7】cram into your backpack -> a huge pile of books | 【期末真题考点】2024期末Q58干扰项！搭配 cram A into B; cram for an exam",
+    "example": "In trying to cram so much into our lives, we are actually deteriorating the quality of those lives.",
+    "example_trans": "试图把太多事情硬塞进生活里，实际上正在降低我们的生活质量。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_185",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "dash",
+    "phonetic": "/dæʃ/",
+    "meaning": "[v./n.] 急奔，猛冲；破折号；少许",
+    "detail": "【Unit 2 黑体核心词】= run in a great hurry | U2速测Q4 & 篇章翻译: Most people today are dashing through their life; make a dash for",
+    "example": "Seeing that the doors were about to close, she made a dash for the train.",
+    "example_trans": "看到车门即将关闭，她拔腿朝列车冲了过去。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_186",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "eloquent",
+    "phonetic": "/ˈeləkwənt/",
+    "meaning": "[adj.] 雄辩的，流利的，有说服力的",
+    "detail": "【Unit 2 黑体核心词★ / 速测Q5】= well-expressed and effective in persuading people | 【期末真题考点】2024期末Q57原题：He is always so eloquent, so expressive, that a lovely bird can fly out of his mouth.",
+    "example": "Because Max is such an eloquent speaker, he was asked to give the toast at his grandfather’s 75th birthday party.",
+    "example_trans": "由于马克斯是一位极其富有口才和感染力的演讲者，他受邀在祖父75岁生日聚会上致祝酒词。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_187",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "hasty",
+    "phonetic": "/ˈheɪsti/",
+    "meaning": "[adj.] 匆忙的，仓促的，草率的",
+    "detail": "【Unit 2 黑体核心词 / 速测Q6】= said, made or done in a hurry | U2 Pract. 1.3: regretting their hasty marriage; make a hasty decision",
+    "example": "When Sydney overheard her friends regretting their hasty marriage, she decided not to rush into a decision.",
+    "example_trans": "当西德尼无意中听到朋友后悔仓促结婚时，她决定不再草率做决定。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_188",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "hectic",
+    "phonetic": "/ˈhektɪk/",
+    "meaning": "[adj.] 紧张忙碌的，忙乱的，纷扰的",
+    "detail": "【Unit 2 黑体核心词★ / 速测Q7】= full of incessant or frantic activity | U2 Cloze 2 & 篇章翻译: watch videos after a hectic day",
+    "example": "Most people today are dashing through their life, so they hope to feel relieved after a hectic day.",
+    "example_trans": "如今大多数人都在忙忙碌碌地赶路，因此他们希望在紧张繁忙的一天后能感到一丝轻松。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_189",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "herald",
+    "phonetic": "/ˈherəld/",
+    "meaning": "[v./n.] 预示……的来临，宣告，吹嘘；先驱，信使",
+    "detail": "【Unit 2 黑体核心词 / 速测Q8】= say publicly that sth. will be good or important | U2 Pract. 1.4: the much heralded re-organization of the Louvre",
+    "example": "The first warm days of March usually herald the arrival of spring and a promising future.",
+    "example_trans": "三月里最初几个温暖的日子通常预示着春天的到来和充满希望的前景。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_190",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "meaning": "[n.] 脉冲，电信号；冲动，一时的念头",
+    "detail": "【Unit 2 黑体核心词 / 速测Q9】= a surge of electrical power; sudden urge | U2 Pract. 1.5: an electronic impulse of -40 millivolts; buy on impulse (冲动消费)",
+    "example": "Instead, humanity has created an artificial time environment punctuated by mechanical contrivances and electronic impulses.",
+    "example_trans": "相反，人类创造了一个由机械装置和电子脉冲不时打断的人造时间环境。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_191",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "instantaneous",
+    "phonetic": "/ˌɪnstənˈteɪniəs/",
+    "meaning": "[adj.] 瞬间的，即时的，立刻发生的",
+    "detail": "【Unit 2 黑体核心词 / 小测Q20】instantaneous means: occurring with no delay | U2 Pract. 1.11 & Cloze 5: instantaneous access to information",
+    "example": "Fear produces an instantaneous change in heart rate and a narrowed, attentive focus.",
+    "example_trans": "恐惧会导致心率瞬间改变，并使注意力急剧集中。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_192",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "instrumental",
+    "phonetic": "/ˌɪnstrʊˈmentl/",
+    "meaning": "[adj.] 起关键作用的，有重大帮助的；器乐的",
+    "detail": "【Unit 2 黑体核心词 / 小测Q8】be instrumental in developing the new treatment | 【期末真题考点】2024期末Q48原题：Henry played an instrumental role in shaping my view of the world（必背搭配 be instrumental in / play an instrumental role in）",
+    "example": "The city’s excellent transport facilities are instrumental in allowing me to enjoy a wide range of activities.",
+    "example_trans": "城市卓越的交通设施在让我能够享受丰富多彩的活动方面起到了关键作用。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_193",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "ironic",
+    "phonetic": "/aɪˈrɒnɪk/",
+    "meaning": "[adj.] 讽刺的，出乎意料而好笑的，啼笑皆非的",
+    "detail": "【Unit 2 黑体核心词 / 速测Q12】It is ironic that... | U2 Cloze 8 & 单元测试Q1: It is ironic that an app meant to save time keeps distracting us",
+    "example": "It is ironic that an app designed to save time keeps sending distracting alerts all day long.",
+    "example_trans": "具有讽刺意味的是，一款本意是节省时间的应用却一整天都在发令人分心的提醒。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_194",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "literal",
+    "phonetic": "/ˈlɪtərəl/",
+    "meaning": "[adj.] 字面意义的，原义的；毫不夸张的",
+    "detail": "【Unit 2 黑体核心词 / 小测Q3】break the ice literally (用冰镐真破冰 vs. 习语“打破僵局”) | 【期末真题考点】2024期末Q57干扰项！辨析 literal (直译/字面的) vs. liberal (意译的/自由的)",
+    "example": "The child, who took a literal interpretation of “mountain climbing”, got down on all fours at the foot of the hill.",
+    "example_trans": "那个对“爬山”按字面意思理解的孩子，刚到山脚就四肢着地爬了起来。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_195",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "lump",
+    "phonetic": "/lʌmp/",
+    "meaning": "[v./n.] 把……归并在/混为一谈；块，团",
+    "detail": "【Unit 2 黑体核心词 / 速测Q14】课本含核心短语 lump ... (in) with ... (把……与……归为一组一并对待) | U2 Pract. 3.3: having all the tasks lumped together",
+    "example": "Instead of having all the tasks lumped together, arrange them in order of importance before you start.",
+    "example_trans": "与其把所有任务一股脑混在一起，不如在动手前按重要程度排好序。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_196",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "mastery",
+    "phonetic": "/ˈmɑːstəri/",
+    "meaning": "[n.] 控制，驾驭，掌控；精通，熟练掌握",
+    "detail": "【Unit 2 黑体核心词 / 小测Q13】guitarist who teaches a master class | 【期末真题考点】2024期末Q54干扰项！搭配 mastery over life / nature; mastery of two languages",
+    "example": "The environmental initiative calls for human-nature harmony rather than human mastery over nature.",
+    "example_trans": "这项环保倡议呼吁人与自然和谐共生，而非人类对自然的支配与控制。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_197",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "positive",
+    "phonetic": "/ˈpɒzətɪv/",
+    "meaning": "[adj.] 良好的，有益的；积极乐观的；确信的，正面的",
+    "detail": "【Unit 2 黑体核心词 / 速测Q16】U2 Cloze 11 & 篇章翻译: feedback ... is very positive | 反义词 negative",
+    "example": "Speed is still viewed as generally positive — something that will help us all enrich our lives.",
+    "example_trans": "速度仍然被普遍视为积极有益的事物——能帮助我们所有人丰富生活的东西。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_198",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "sensation",
+    "phonetic": "/senˈseɪʃən/",
+    "meaning": "[n.] 感觉，物理感受；轰动事件/人物",
+    "detail": "【Unit 2 黑体核心词★ / 速测Q17】= a physical feeling | 【期末真题考点】2024期末Q54干扰项！U2 Pract. 3.1: a whole range of unusual sensations",
+    "example": "The roller coaster ride provides a whole range of intense sensations as you climb up and drop down.",
+    "example_trans": "乘坐过山车时，随着攀升与俯冲，你会体验到一连串强烈的感官刺激。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_199",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "skeptical",
+    "phonetic": "/ˈskeptɪkl/",
+    "meaning": "[adj.] 怀疑的，持保留态度的（英拼 sceptical）",
+    "detail": "【Unit 2 黑体核心词★ / 小测Q15】skeptical means: marked by or given to doubt | 【期末真题考点】2024期末Q57干扰项！固定介词 be skeptical of / about / toward",
+    "example": "Even many activists who are skeptical of the wonders of modern progress look on speed as an undeniable asset.",
+    "example_trans": "甚至连许多对现代进步奇迹持怀疑态度的活动家，也将速度视为一种不可否认的宝贵优势。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_200",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "spin",
+    "phonetic": "/spɪn/",
+    "meaning": "[v./n.] （使）快速旋转，打转；失控；编造，纺纱",
+    "detail": "【Unit 2 黑体核心词 / 单元测试Q9,Q18】spin out of control (失控打转，U2篇章翻译原句); spinning wheel; 过去式/分词 spun",
+    "example": "Her overseas followers who feel modern life is spinning out of control find comfort in her peaceful videos.",
+    "example_trans": "那些觉得现代生活正快得失控的海外粉丝，从她宁静的视频中找到了慰藉。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_201",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "spontaneous",
+    "phonetic": "/spɒnˈteɪniəs/",
+    "meaning": "[adj.] 自发的，自然的，无预先计划的",
+    "detail": "【Unit 2 黑体核心词 / 速测Q19】= happening in a natural, sudden way without planning | 【期末真题考点】2024期末Q48干扰项！U2篇章翻译核心词",
+    "example": "We have become more organized, yet far less spontaneous and joyful in our daily experiences.",
+    "example_trans": "我们做事变得更有条理，但在日常体验中却远不如过去那样随性自在和快乐。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_202",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "stretch",
+    "phonetic": "/stretʃ/",
+    "meaning": "[n./v.] （连续的）一段时间；一片（土地/水域）；延伸，拉长",
+    "detail": "【Unit 2 黑体核心词 / 速测Q21】= a continuous period of time | 【期末真题考点】2024期末Q54原题：Zheng Qinwen embarked on a grueling stretch of four consecutive tournaments（连续一段赛程）!",
+    "example": "During one particularly busy stretch last autumn, she worked twelve days in a row without taking a single break.",
+    "example_trans": "在去年秋天特别忙碌的一段日子里，她一连工作了十二天，一天也没休息。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_203",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "swift",
+    "phonetic": "/swɪft/",
+    "meaning": "[adj.] 迅速的，快的，敏捷的",
+    "detail": "【Unit 2 黑体核心词 / 小测Q16】animal considered swift -> hawk（鹰）| U2 Cloze 13: ever swifter; take swift action (采取迅速行动)",
+    "example": "The university took swift action to protect students’ safety and repaired the damaged bridge that afternoon.",
+    "example_trans": "学校迅速采取行动保障学生安全，当天下午就修好了受损的桥梁。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_204",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "tempo",
+    "phonetic": "/ˈtempəʊ/",
+    "meaning": "[n.] （事件发展的）速度，节奏，步调；节拍",
+    "detail": "【Unit 2 黑体核心词★ / 小测Q5】changing my tempo to work faster and stay focused | U2 Cloze 12: the tempo at which ideas bounce off one another",
+    "example": "The coach increased the tempo of the training session, leaving less rest time between exercises.",
+    "example_trans": "教练加快了训练课的节奏，缩短了各项练习之间的休息间隔。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_205",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "weave",
+    "phonetic": "/wiːv/",
+    "meaning": "[v.] 迂回穿行，穿行（以避开障碍）；编织，交织",
+    "detail": "【Unit 2 黑体核心词 / 速测Q24】= move in a winding or zigzag course | 过去式 wove / 过去分词 woven；U2 Pract. 1.9: weaving through the crowd",
+    "example": "When I returned to the other side of the barricade, I caught sight of the students weaving through the crowd.",
+    "example_trans": "当我回到路障另一侧时，一眼看见学生们正在人群中灵活穿梭。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_206",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "witness",
+    "phonetic": "/ˈwɪtnəs/",
+    "meaning": "[v./n.] 目击，亲眼见证；目击者，证人",
+    "detail": "【Unit 2 黑体核心词 / 小测Q19】witness -> a person who describes seeing a robbery take place | U2 Cloze 9 & 翻译: Li Ziqi witnessed her followers surpass 10 million",
+    "example": "Chinese food blogger Li Ziqi witnessed her followers surpass 10 million after sharing videos of her rural life.",
+    "example_trans": "中国美食博主李子柒在分享乡村生活视频后，见证了自己的粉丝数突破一千万。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_207",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "squeeze",
+    "phonetic": "/skwiːz/",
+    "meaning": "[v./n.] （使）挤入，挤压，塞进；紧握，压榨",
+    "detail": "【Unit 2 黑体核心词 / 小测Q9】squeeze means to: compress out of natural shape or condition | 搭配 squeeze through / squeeze into / squeeze in (挤时间做)",
+    "example": "I tried to squeeze in a short visit to my favorite used-book store before my afternoon appointment.",
+    "example_trans": "我试着在下午的约会前硬挤出点时间，去我最喜欢的旧书店逛一会儿。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_208",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "set out (to do)",
+    "phonetic": "/set aʊt/",
+    "meaning": "[phr v.] 着手做，打算做；动身出发",
+    "detail": "【Unit 2 黑体核心词组 / 速测Q25】= intend to do; start doing | U2篇章翻译: she set out to film her life there; set out on a journey",
+    "example": "Instead of lumping all tasks together, organize them by priority and set out to accomplish them one by one.",
+    "example_trans": "不要把所有任务堆在一起，按优先级排好，然后着手逐一完成。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_209",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "head for",
+    "phonetic": "/hed fɔː/",
+    "meaning": "[phr v.] 朝……进发，前往；走向（某种结局）",
+    "detail": "【Unit 2 黑体核心词组 / 单元测试Q36】= go toward | U2 Pract. 2.3: heading for a lunch appointment; head for trouble",
+    "example": "At the age of 14, she left home and headed for the big city in search of work.",
+    "example_trans": "十四岁那年，她离开家乡前往大城市谋生。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_210",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "give way to",
+    "phonetic": "/ɡɪv weɪ tuː/",
+    "meaning": "[phrase] 让位于，被……取代；向……屈服",
+    "detail": "【Unit 2 黑体核心词组 / 速测Q26】= yield to | U2 Pract. 3.3: your workday has given way to a whirlwind of meetings",
+    "example": "Over the next few years, manual routines will give way to far more efficient digital workflows.",
+    "example_trans": "在未来几年里，传统手工作业将让位于高效得多的数字化工作流程。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_211",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "bring up",
+    "phonetic": "/brɪŋ ʌp/",
+    "meaning": "[phr v.] 提及，提出（话题）；抚养成人；呕吐",
+    "detail": "【Unit 2 黑体核心词组 / 单元测试Q7】= introduce a subject into a discussion | U2篇章翻译: When reporters brought up these questions...",
+    "example": "When reporters brought up skeptical remarks about her countryside videos, Li answered calmly without any script.",
+    "example_trans": "当记者提起对她乡村视频的质疑时，李子柒坦然回应说拍摄时从不需要脚本。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_212",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "off and running",
+    "phonetic": "/ɒf ænd ˈrʌnɪŋ/",
+    "meaning": "[phrase] 顺利启动，迅速展开，开局良好",
+    "detail": "【Unit 2 黑体核心词组 / 单元测试Q30】= making a good start and usually progressing well | U2 Pract. 1.1: we were off and running and appeared to finish on schedule",
+    "example": "The construction of the science building was going to take two years, but we were soon off and running smoothly.",
+    "example_trans": "这栋教学楼原计划耗时两年，但我们很快顺利开工并全速推进。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_213",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "critic",
+    "phonetic": "/ˈkrɪtɪk/",
+    "meaning": "[n.] 批评者，批评家；评论员，评论家",
+    "detail": "【Unit 2 小测Q4原题】critic means: someone who frequently finds fault or makes harsh judgments | 课本U2白体四级词；易混区分 critic (人：批评家) vs. criticism (n. 批评) vs. critical (adj. 批判的/关键的)",
+    "example": "Social critics have spoken out against the idea that moving faster is always better for society.",
+    "example_trans": "社会评论家们纷纷发声，反对“速度越快对社会越有益”的观念。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_214",
+    "slashed": false,
+    "status_updated_at": 0
+  },
+  {
+    "word": "dazzling",
+    "phonetic": "/ˈdæzlɪŋ/",
+    "meaning": "[adj.] 令人眼花缭乱的，耀眼的，惊艳绝伦的",
+    "detail": "【Unit 2 小测Q14原题】dazzling means: amazingly impressive | 源于课本U2 Text A 白体六级★词 dazzle (vt. 使倾倒/使眼花缭乱)",
+    "example": "We are constantly bombarded by a dazzling proliferation of time-saving devices and apps.",
+    "example_trans": "各种号称能省时的新设备与应用层出不穷，令人眼花缭乱。",
+    "source": "Unit 2 补漏 · 黑体/小测",
+    "id": "midterm_215",
+    "slashed": false,
+    "status_updated_at": 0
   }
 ]

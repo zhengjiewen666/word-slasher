@@ -32,7 +32,21 @@ module.exports = async (req, res) => {
         return res.status(404).json({ error: 'Sync file not found in gist' });
       }
 
-      const parsed = JSON.parse(fileData.content);
+      let rawContent = fileData.content;
+      if (fileData.truncated && fileData.raw_url) {
+        const rawRes = await fetch(fileData.raw_url, {
+          headers: {
+            Authorization: `token ${GITHUB_TOKEN}`,
+            'User-Agent': 'WordSlasher-Sync'
+          }
+        });
+        if (!rawRes.ok) {
+          return res.status(rawRes.status).json({ error: `Gist raw fetch failed: ${rawRes.statusText}` });
+        }
+        rawContent = await rawRes.text();
+      }
+
+      const parsed = JSON.parse(rawContent);
       return res.status(200).json(parsed);
     }
 
