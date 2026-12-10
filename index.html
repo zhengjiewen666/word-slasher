@@ -712,7 +712,8 @@
       font-style: italic;
     }
 
-    .context-sentence-text mark {
+    .context-sentence-text mark,
+    #detailModalBody mark {
       background: #fef08a;
       color: #854d0e;
       padding: 1px 4px;
@@ -1412,16 +1413,247 @@
       window.speechSynthesis.speak(utter);
     }
 
-    // 例句关键词高亮辅助
+    // 例句关键词/词组高亮辅助（支持完整词组、占位符、可分短语与不规则词形）
+    const HIGHLIGHT_IRREG = {
+      be: ['be', 'am', 'is', 'are', 'was', 'were', 'been', 'being'],
+      have: ['have', 'has', 'had', 'having'],
+      do: ['do', 'does', 'did', 'done', 'doing'],
+      go: ['go', 'goes', 'went', 'gone', 'going'],
+      take: ['take', 'takes', 'took', 'taken', 'taking'],
+      give: ['give', 'gives', 'gave', 'given', 'giving'],
+      make: ['make', 'makes', 'made', 'making'],
+      come: ['come', 'comes', 'came', 'coming'],
+      run: ['run', 'runs', 'ran', 'running'],
+      get: ['get', 'gets', 'got', 'gotten', 'getting'],
+      leave: ['leave', 'leaves', 'left', 'leaving'],
+      bring: ['bring', 'brings', 'brought', 'bringing'],
+      catch: ['catch', 'catches', 'caught', 'catching'],
+      hold: ['hold', 'holds', 'held', 'holding'],
+      draw: ['draw', 'draws', 'drew', 'drawn', 'drawing'],
+      put: ['put', 'puts', 'putting'],
+      set: ['set', 'sets', 'setting'],
+      buy: ['buy', 'buys', 'bought', 'buying'],
+      keep: ['keep', 'keeps', 'kept', 'keeping'],
+      speak: ['speak', 'speaks', 'spoke', 'spoken', 'speaking'],
+      stand: ['stand', 'stands', 'stood', 'standing'],
+      strike: ['strike', 'strikes', 'struck', 'striking'],
+      hit: ['hit', 'hits', 'hitting'],
+      beat: ['beat', 'beats', 'beaten', 'beating'],
+      lose: ['lose', 'loses', 'lost', 'losing'],
+      find: ['find', 'finds', 'found', 'finding'],
+      fall: ['fall', 'falls', 'fell', 'fallen', 'falling'],
+      see: ['see', 'sees', 'saw', 'seen', 'seeing'],
+      think: ['think', 'thinks', 'thought', 'thinking'],
+      tell: ['tell', 'tells', 'told', 'telling'],
+      feel: ['feel', 'feels', 'felt', 'feeling'],
+      break: ['break', 'breaks', 'broke', 'broken', 'breaking'],
+      build: ['build', 'builds', 'built', 'building'],
+      begin: ['begin', 'begins', 'began', 'begun', 'beginning'],
+      choose: ['choose', 'chooses', 'chose', 'chosen', 'choosing'],
+      cut: ['cut', 'cuts', 'cutting'],
+      drive: ['drive', 'drives', 'drove', 'driven', 'driving'],
+      grow: ['grow', 'grows', 'grew', 'grown', 'growing'],
+      know: ['know', 'knows', 'knew', 'known', 'knowing'],
+      lead: ['lead', 'leads', 'led', 'leading'],
+      let: ['let', 'lets', 'letting'],
+      lie: ['lie', 'lies', 'lay', 'lain', 'lying'],
+      meet: ['meet', 'meets', 'met', 'meeting'],
+      pay: ['pay', 'pays', 'paid', 'paying'],
+      rise: ['rise', 'rises', 'rose', 'risen', 'rising'],
+      say: ['say', 'says', 'said', 'saying'],
+      seek: ['seek', 'seeks', 'sought', 'seeking'],
+      sell: ['sell', 'sells', 'sold', 'selling'],
+      send: ['send', 'sends', 'sent', 'sending'],
+      sit: ['sit', 'sits', 'sat', 'sitting'],
+      spend: ['spend', 'spends', 'spent', 'spending'],
+      stick: ['stick', 'sticks', 'stuck', 'sticking'],
+      sweep: ['sweep', 'sweeps', 'swept', 'sweeping'],
+      teach: ['teach', 'teaches', 'taught', 'teaching'],
+      throw: ['throw', 'throws', 'threw', 'thrown', 'throwing'],
+      wear: ['wear', 'wears', 'wore', 'worn', 'wearing'],
+      win: ['win', 'wins', 'won', 'winning'],
+      write: ['write', 'writes', 'wrote', 'written', 'writing'],
+      weave: ['weave', 'weaves', 'wove', 'woven', 'weaving', 'weaved']
+    };
+    const HIGHLIGHT_REV_IRREG = {};
+    for (const forms of Object.values(HIGHLIGHT_IRREG)) {
+      // Only map base, 3sg, and -ing forms (avoid past-tense homonyms like found/saw/fell/left/rose)
+      const lemmaKeys = forms[0] === 'be' ? ['be', 'am', 'is', 'are', 'being'] : [forms[0], forms[1], forms[forms.length - 1]];
+      for (const f of lemmaKeys) {
+        if (f) HIGHLIGHT_REV_IRREG[f] = forms;
+      }
+    }
+    const HIGHLIGHT_CLOSED = new Set([
+      'a', 'an', 'the', 'in', 'on', 'at', 'to', 'of', 'by', 'as', 'up', 'it', 'is', 'be', 'or', 'no', 'so', 'if',
+      'for', 'out', 'off', 'all', 'own', 'and', 'its', 'his', 'her', 'our', 'not', 'with', 'from', 'into',
+      'over', 'upon', 'down', 'under', 'about', 'after', 'before', 'through', 'against', 'between'
+    ]);
+    const escHighlightRx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    function buildTokenRegex(tok, isSingleWord = false) {
+      const raw = tok.trim();
+      const low = raw.toLowerCase();
+      if (low === "one's" || low === "one\u2019s" || low === 'ones') {
+        return "(?:(?:the|a|an|this|that|my|your|his|her|our|their)\\s+)?(?:my|your|his|her|its|our|their|one['\u2019]s|[a-z]+['\u2019]s|[a-z]+s['\u2019])";
+      }
+      if (low === 'oneself' || low === 'itself/oneself' || low === 'oneself/itself') {
+        return '(?:myself|yourself|himself|herself|itself|ourselves|yourselves|themselves|oneself)';
+      }
+      if (low.includes('/')) {
+        const parts = raw.split('/').filter(p => p.trim()).map(p => buildTokenRegex(p, isSingleWord));
+        return '(?:' + parts.join('|') + ')';
+      }
+      if (low.includes('(-)')) {
+        return raw.split('(-)').map(escHighlightRx).join('[- ]?') + '(?:s|es)?';
+      }
+      if ((low === 'the' || low === 'a' || low === 'an') && !isSingleWord) {
+        return '(?:the|a|an|my|your|his|her|its|our|their|this|that)';
+      }
+      if (HIGHLIGHT_REV_IRREG[low]) {
+        return '(?:' + HIGHLIGHT_REV_IRREG[low].join('|') + ')';
+      }
+      if (HIGHLIGHT_CLOSED.has(low) && !isSingleWord) {
+        return escHighlightRx(raw);
+      }
+      if (low.includes('-')) {
+        return raw.split('-').map(p => buildTokenRegex(p, false)).join('[-\\s]');
+      }
+      const esc = escHighlightRx(raw);
+      const alts = new Set();
+      alts.add(esc + (isSingleWord ? '[a-z]*' : '(?:s|es|ed|d|ing|er|est|ly|ion|ions|ment|ments)?'));
+      if (low.includes('iz')) alts.add(escHighlightRx(low.replace(/iz/g, 'is')) + '[a-z]*');
+      if (low.includes('is') && low.length >= 6) alts.add(escHighlightRx(low.replace(/is/g, 'iz')) + '[a-z]*');
+      if (low.length >= 4 && low.endsWith('e')) {
+        alts.add(escHighlightRx(low.slice(0, -1)) + '(?:ing|ed|es|er|est|ation|ations|al|ic)?');
+      }
+      if (low.length >= 3 && /[bcdfghjklmnpqrstvwxz]y$/.test(low)) {
+        alts.add(escHighlightRx(low.slice(0, -1)) + '(?:y|ies|ied|ying|ier|iest|ily)');
+      }
+      if (low.length >= 3 && /[aeiou][bcdfghjklmnpqrstvwxz]$/.test(low) && !/[wxy]$/.test(low)) {
+        alts.add(escHighlightRx(low + low.slice(-1)) + '(?:ed|ing|er|est)');
+      }
+      if (low.length >= 5 && /[ae]nt$/.test(low)) {
+        alts.add(escHighlightRx(low.slice(0, -2)) + '(?:nt|nce|nces|ncy)');
+      }
+      if (low.length >= 8 && low.endsWith('ization')) {
+        alts.add(escHighlightRx(low.slice(0, -7)) + '(?:iz[a-z]*|is[a-z]*|al|ally)');
+      }
+      if (low.length >= 5 && low.endsWith('ed')) {
+        alts.add(escHighlightRx(low.slice(0, -2)) + '(?:e|es|ed|ing)?');
+      }
+      if (low.length >= 6 && low.endsWith('ing')) {
+        alts.add(escHighlightRx(low.slice(0, -3)) + '(?:e|es|ed|ing)?');
+      }
+      if (low.length >= 4 && low.endsWith('s') && !low.endsWith('ss') && !low.endsWith('us')) {
+        alts.add(escHighlightRx(low.slice(0, -1)) + '(?:s|es|ed|ing)?');
+      }
+      return '(?:' + [...alts].join('|') + ')';
+    }
+
+    function buildHighlightCandidates(word) {
+      const w = word.trim();
+      const rawAlts = w.split(/\s+\/\s+/).map(a => a.trim()).filter(Boolean);
+      let expanded = rawAlts;
+      if (rawAlts.length === 2 && rawAlts[0].includes(' ') && !rawAlts[1].includes(' ') && !rawAlts[1].includes('-')) {
+        const parts = rawAlts[0].split(/\s+/);
+        const prefix = parts.slice(0, -1).join(' ');
+        expanded = [rawAlts[0], prefix + ' ' + rawAlts[1]];
+      }
+      const cands = [];
+      for (let alt of expanded) {
+        alt = alt.replace(/\([^a-zA-Z0-9\-\s'"\u2019]*\)/g, '').trim();
+        if (/\([a-zA-Z][^)]*\)/.test(alt)) {
+          const withParen = alt.replace(/\(([^)]+)\)/g, '$1').replace(/\s+/g, ' ').trim();
+          const withoutParen = alt.replace(/\s*\([^)]+\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+          if (withParen) cands.push(withParen);
+          if (withoutParen) cands.push(withoutParen);
+        } else if (alt) {
+          cands.push(alt);
+        }
+      }
+      const cleaned = [];
+      for (const c of cands) {
+        const c2 = c.replace(/\s+(?:sb\.?|sth\.?|somebody|something)(?:\/(?:sb\.?|sth\.?))?$/i, '').trim();
+        if (c2 && !cleaned.includes(c2)) cleaned.push(c2);
+      }
+      return cleaned;
+    }
+
+    function matchContiguousPhrase(sentence, cand) {
+      const tokens = cand.split(/\s+/);
+      const isSingle = tokens.length === 1;
+      const parts = [];
+      for (const t of tokens) {
+        if (/^(?:sb\.?|sth\.?|somebody|something)(?:\/(?:sb\.?|sth\.?))?$/i.test(t)) {
+          parts.push("(?:[a-zA-Z'\u2019-]+(?:\\s+[a-zA-Z'\u2019-]+){0,2}\\s+)?");
+        } else {
+          const tr = buildTokenRegex(t, isSingle);
+          if (parts.length && !parts[parts.length - 1].endsWith('?')) parts.push('(?:\\s+|-)');
+          parts.push(tr);
+        }
+      }
+      const rx = new RegExp(`\\b(${parts.join('')})\\b`, 'gi');
+      return rx.test(sentence) ? sentence.replace(rx, '<mark>$1</mark>') : null;
+    }
+
+    function matchSeparablePhrase(sentence, cand) {
+      const tokens = cand.split(/\s+/).filter(t => !/^(?:sb\.?|sth\.?|somebody|something)(?:\/(?:sb\.?|sth\.?))?$/i.test(t));
+      if (tokens.length < 2) return null;
+      const tokenPats = tokens.map((t, idx) => {
+        let tr = buildTokenRegex(t, false);
+        if (idx === tokens.length - 1 && t.length >= 4 && !HIGHLIGHT_CLOSED.has(t.toLowerCase())) {
+          tr = `(?:[a-z]*${tr})`;
+        }
+        return tr;
+      });
+      const gap = "(?:\\s+[a-zA-Z0-9'\u2019-]+){0,4}\\s+";
+      const rx = new RegExp(`\\b(${tokenPats.join(gap)})\\b`, 'gi');
+      return rx.test(sentence) ? sentence.replace(rx, '<mark>$1</mark>') : null;
+    }
+
     function highlightWordInText(sentence, word) {
       if (!sentence || !word) return sentence || '';
       try {
-        const cleanWord = word.trim();
-        const firstPart = cleanWord.split(' ')[0].replace(/[^a-zA-Z]/g, '');
-        const targetPattern = firstPart.length >= 3 ? firstPart : cleanWord;
-        const escaped = targetPattern.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const regex = new RegExp(`(\\b${escaped}([a-z]*)\\b)`, 'gi');
-        return sentence.replace(regex, '<mark>$1</mark>');
+        const cands = buildHighlightCandidates(word);
+        if (!cands.length) return sentence;
+        const allSingle = cands.every(c => !c.includes(' '));
+        if (allSingle) {
+          const pat = cands.map(c => buildTokenRegex(c, true)).join('|');
+          const rx = new RegExp(`\\b(${pat})\\b`, 'gi');
+          return rx.test(sentence) ? sentence.replace(rx, '<mark>$1</mark>') : sentence;
+        }
+        // Pass 1: contiguous phrase match (including mid-phrase optional sb./sth.)
+        for (const c of cands) {
+          const res = matchContiguousPhrase(sentence, c);
+          if (res !== null) return res;
+        }
+        // Pass 2: separable or modified phrase match (0..4 intervening words)
+        for (const c of cands) {
+          const res = matchSeparablePhrase(sentence, c);
+          if (res !== null) return res;
+        }
+        // Pass 2.5: negation-transformed idiom (e.g. 'have nothing to lose' -> 'have to lose')
+        for (const c of cands) {
+          if (/\bnothing\b/i.test(c)) {
+            const withoutNeg = c.replace(/\bnothing\b/gi, '').replace(/\s+/g, ' ').trim();
+            if (withoutNeg) {
+              const r1 = matchContiguousPhrase(sentence, withoutNeg);
+              if (r1 !== null) return r1;
+              const r2 = matchSeparablePhrase(sentence, withoutNeg);
+              if (r2 !== null) return r2;
+            }
+          }
+        }
+        // Pass 3: content-word fallback only when full phrase cannot match
+        for (const c of cands) {
+          const tokens = c.split(/\s+/).filter(t => t.length >= 4 && !HIGHLIGHT_CLOSED.has(t.toLowerCase()));
+          if (tokens.length) {
+            const pat = tokens.map(t => buildTokenRegex(t, true)).join('|');
+            const rx = new RegExp(`\\b(${pat})\\b`, 'gi');
+            if (rx.test(sentence)) return sentence.replace(rx, '<mark>$1</mark>');
+          }
+        }
+        return sentence;
       } catch (e) {
         return sentence;
       }
