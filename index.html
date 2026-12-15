@@ -1363,54 +1363,14 @@
     }
 
     // ==========================================
-    // 1. Web Audio API 破风刀剑劈砍音效
+    // 1. 音效与朗读已彻底静音禁用
     // ==========================================
     function playSlashSound() {
-      try {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return;
-        const ctx = new AudioCtx();
-        const duration = 0.16;
-        const bufferSize = ctx.sampleRate * duration;
-        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-        const data = buffer.getChannelData(0);
-
-        for (let i = 0; i < bufferSize; i++) {
-          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.04));
-        }
-
-        const noise = ctx.createBufferSource();
-        noise.buffer = buffer;
-
-        const filter = ctx.createBiquadFilter();
-        filter.type = 'bandpass';
-        filter.frequency.setValueAtTime(4500, ctx.currentTime);
-        filter.frequency.exponentialRampToValueAtTime(700, ctx.currentTime + duration);
-        filter.Q.value = 2.8;
-
-        const gain = ctx.createGain();
-        gain.gain.setValueAtTime(0.85, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + duration);
-
-        noise.connect(filter);
-        filter.connect(gain);
-        gain.connect(ctx.destination);
-        noise.start();
-      } catch (e) {}
-
-      if (navigator.vibrate) {
-        try { navigator.vibrate([15, 30, 20]); } catch(e) {}
-      }
+      return;
     }
 
-    // 朗读发音 (Web Speech API)
-    function pronounce(word) {
-      if (!window.speechSynthesis) return;
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(word);
-      utter.lang = 'en-US';
-      utter.rate = 0.9;
-      window.speechSynthesis.speak(utter);
+    function pronounce() {
+      return;
     }
 
     // 例句关键词/词组高亮辅助（支持完整词组、占位符、可分短语与不规则词形）
@@ -12111,7 +12071,6 @@
             <div class="word-title-row">
               <span class="word-name">${item.word}</span>
               ${item.phonetic ? `<span class="word-phonetic">${item.phonetic}</span>` : ''}
-              <button class="pronounce-btn" onclick="pronounce('${item.word.replace(/'/g, "\\\'")}')" title="朗读">🔊 读音</button>
             </div>
             <div class="meaning-wrap ${isMasked ? 'is-masked' : ''}" id="meaning-${item.id}" onclick="toggleMeaning('${item.id}')" title="点击切换 遮住 / 揭开 释义">
               <span class="meaning-text">${item.meaning || '（暂无简单释义，点击详细查看）'}</span>
@@ -12246,7 +12205,6 @@
         <div class="dict-hero">
           <span class="dict-word">${item.word}</span>
           <span class="word-phonetic">${item.phonetic || dict?.phonetic || ''}</span>
-          <button class="pronounce-btn" onclick="pronounce('${item.word.replace(/'/g, "\\\'")}')">🔊 发音</button>
         </div>
         ${item.source ? `
           <div style="margin-bottom:12px;">
@@ -12288,7 +12246,6 @@
         <div class="dict-hero">
           <span class="dict-word">${item.word}</span>
           <span class="word-phonetic">${item.phonetic || ''}</span>
-          <button class="pronounce-btn" onclick="pronounce('${item.word.replace(/'/g, "\\\'")}')">🔊 发音</button>
         </div>
         ${item.source ? `
           <div style="margin-bottom:12px;">
