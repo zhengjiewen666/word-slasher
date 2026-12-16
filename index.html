@@ -1343,8 +1343,26 @@
   </div>
 
   <script>
-    // 原生轻量 Toast 提示
-    function showToast(msg, icon = '💡') {
+    // 原生轻量 Toast 提示（支持 3 秒 Undo 撤回）
+    window.__pendingToastUndo = null;
+
+    function triggerPendingToastUndo() {
+      const fn = window.__pendingToastUndo;
+      window.__pendingToastUndo = null;
+      const toast = document.getElementById('sys-toast');
+      if (toast) {
+        clearTimeout(window.__toastTimer);
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateX(-50%) translateY(-8px)';
+        toast.style.pointerEvents = 'none';
+      }
+      if (typeof fn === 'function') {
+        fn();
+      }
+    }
+    window.triggerPendingToastUndo = triggerPendingToastUndo;
+
+    function showToast(msg, icon = '💡', options = {}) {
       let toast = document.getElementById('sys-toast');
       if (!toast) {
         toast = document.createElement('div');
@@ -1352,14 +1370,45 @@
         toast.style.cssText = 'position:fixed; top:24px; left:50%; transform:translateX(-50%); background:rgba(15,23,42,0.92); backdrop-filter:blur(8px); color:#ffffff; padding:10px 20px; border-radius:12px; font-size:14px; font-weight:600; z-index:99999; box-shadow:0 10px 30px rgba(0,0,0,0.25); transition:all 0.25s ease; opacity:0; pointer-events:none; display:flex; align-items:center; gap:8px; max-width:90%; text-align:center;';
         document.body.appendChild(toast);
       }
-      toast.innerHTML = `<span>${icon}</span><span>${msg}</span>`;
+      const undoFn = (options && typeof options.undoAction === 'function') ? options.undoAction : null;
+      const duration = (options && typeof options.duration === 'number') ? options.duration : (undoFn ? 3000 : 2300);
+      window.__pendingToastUndo = undoFn;
+
+      toast.innerHTML = '';
+      const iconSpan = document.createElement('span');
+      iconSpan.textContent = icon;
+      const msgSpan = document.createElement('span');
+      msgSpan.textContent = msg;
+      toast.appendChild(iconSpan);
+      toast.appendChild(msgSpan);
+
+      if (undoFn) {
+        const undoBtn = document.createElement('button');
+        undoBtn.type = 'button';
+        undoBtn.id = 'sysToastUndoBtn';
+        undoBtn.textContent = '↩️ Undo 撤回';
+        undoBtn.style.cssText = 'margin-left:6px; padding:3px 10px; border-radius:99px; border:1px solid rgba(251,191,36,0.55); background:rgba(251,191,36,0.22); color:#fde68a; font-size:12px; font-weight:700; cursor:pointer; flex-shrink:0;';
+        undoBtn.onclick = (e) => {
+          if (e && e.stopPropagation) e.stopPropagation();
+          triggerPendingToastUndo();
+        };
+        toast.appendChild(undoBtn);
+        toast.style.pointerEvents = 'auto';
+      } else {
+        toast.style.pointerEvents = 'none';
+      }
+
       toast.style.opacity = '1';
       toast.style.transform = 'translateX(-50%) translateY(0)';
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => {
         toast.style.opacity = '0';
         toast.style.transform = 'translateX(-50%) translateY(-8px)';
-      }, 2300);
+        toast.style.pointerEvents = 'none';
+        if (window.__pendingToastUndo === undoFn) {
+          window.__pendingToastUndo = null;
+        }
+      }, duration);
     }
 
     // ==========================================
@@ -12104,29 +12153,42 @@
       `).join('');
     }
 
+    function finalizeSlashWord(modId, id) {
+      const deck = appData.modules[modId] ? appData.modules[modId].deck : getActiveDeck();
+      const target = deck.find(w => w.id === id);
+      if (!target || target.slashed) return;
+      target.slashed = true;
+      target.status_updated_at = Date.now();
+      persist();
+      triggerAutoCloudPush();
+      showToast(`已斩掉「${target.word}」`, '🗡️', {
+        duration: 3000,
+        undoAction: () => undoSlashWord(modId, id)
+      });
+    }
+
+    function undoSlashWord(modId, id) {
+      const deck = appData.modules[modId] ? appData.modules[modId].deck : getActiveDeck();
+      const target = deck.find(w => w.id === id);
+      if (!target) return;
+      target.slashed = false;
+      target.status_updated_at = Date.now();
+      persist();
+      triggerAutoCloudPush();
+      showToast(`已撤回，恢复「${target.word}」`, '↩️');
+    }
+    window.undoSlashWord = undoSlashWord;
+
     function slashWord(id) {
       playSlashSound();
-      const currentDeck = getActiveDeck();
+      const modId = activeModuleId;
       const el = document.getElementById('card-' + id);
       if (el) {
+        if (el.classList.contains('slashing')) return;
         el.classList.add('slashing');
-        setTimeout(() => {
-          const target = currentDeck.find(w => w.id === id);
-          if (target) {
-            target.slashed = true;
-            target.status_updated_at = Date.now();
-            persist();
-            triggerAutoCloudPush();
-          }
-        }, 340);
+        setTimeout(() => finalizeSlashWord(modId, id), 340);
       } else {
-        const target = currentDeck.find(w => w.id === id);
-        if (target) {
-          target.slashed = true;
-          target.status_updated_at = Date.now();
-          persist();
-          triggerAutoCloudPush();
-        }
+        finalizeSlashWord(modId, id);
       }
     }
     window.slashWord = slashWord;
@@ -12448,6 +12510,20 @@ patient capital - 耐心资本`;
     // 键盘快捷盲操
     window.addEventListener('keydown', (e) => {
       if (importModal.classList.contains('open') || detailModal.classList.contains('open')) return;
+      const activeTag = document.activeElement?.tagName;
+      if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || document.activeElement?.isContentEditable) {
+        return;
+      }
+
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && (e.code === 'KeyZ' || (e.key || '').toLowerCase() === 'z')) {
+        if (window.__pendingToastUndo) {
+          e.preventDefault();
+          triggerPendingToastUndo();
+        }
+        return;
+      }
+
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
 
       if (e.code === 'Space') {
         e.preventDefault();
