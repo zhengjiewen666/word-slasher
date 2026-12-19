@@ -12300,10 +12300,6 @@
       target.status_updated_at = Date.now();
       persist();
       triggerAutoCloudPush();
-      showToast(`已斩掉「${target.word}」`, '🗡️', {
-        duration: 3000,
-        undoAction: () => undoSlashWord(modId, id)
-      });
     }
 
     function undoSlashWord(modId, id) {
